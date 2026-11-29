@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28 00:01",
+ "actualizado": "2026-11-29 00:02",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17199,8 +17199,8 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-11-28",
-  "dia_semana": 5,
+  "fecha": "2026-11-29",
+  "dia_semana": 6,
   "eventos": [],
   "reportes": [],
   "gap": null,

@@ -585,7 +585,7 @@ function mostrarLista(lista) {
     + '<th>En contra<span class="c-txt"> antes del máximo</span></th><th class="c-min">Mínimo (30 min)</th><th class="c-dat" style="text-align:left">Datos</th></tr>'
     + (xs.length ? '' : '<tr><td colspan="10" class="n" style="text-align:center;padding:18px">sin señales con estos filtros</td></tr>')
     + xs.map(x => `<tr class="${x.resultado === 'G' ? 'fila-g' : x.resultado === 'P' ? 'fila-p' : ''}">`
-      + `<td><span class="dsem">${(DIAS[x.dia_semana] || '').slice(0, 3)} </span>${fechaCorta(x.fecha)}${x.historico ? ' <span class="n h">· hist.</span>' : ''}</td>`
+      + `<td><span class="dsem">${(DIAS[x.dia_semana] || '').slice(0, 3)} </span>${fechaCorta(x.fecha)}${x.historico ? ' <span class="n h">· hist.</span>' : ''}${x.especial ? ' <span class="n" title="' + String(x.especial).replace(/"/g, '&quot;') + '">' + String(x.especial).split(':')[0] + '</span>' : ''}</td>`
       + `<td><b class="hora">${horaDe(x)}</b></td>` + (varias ? `<td style="text-align:left">${vista(x.senal)}</td>` : '')
       + `<td>${x.lado}</td>`     /* sin strike, entrada ni dolares (20/10, pedido con captura) */
       /* 25/10: el detalle de la señal al pasar el mouse por el resultado (por ejemplo, contra que precio se gano) */
