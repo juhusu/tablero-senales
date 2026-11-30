@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30 09:21",
+ "actualizado": "2026-11-30 09:37",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17196,6 +17196,29 @@
    ],
    "semana": "2026-11-23",
    "dia_semana": 4
+  },
+  {
+   "fecha": "2026-11-30",
+   "senal": "Opening Eyes (motor) TSLA",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "09:32 · PUT 412.5 al ask 5.60",
+   "maximo": 38.4,
+   "unidad": "opción",
+   "minimo": 4.5,
+   "contra": 0.0,
+   "minutos": 1.9,
+   "strike": 412.5,
+   "entrada": 5.6,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:32:15",
+   "activo": "TSLA",
+   "venta": "09:32",
+   "activos": [
+    "TSLA"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 0
   }
  ],
  "hoy": {
@@ -17209,14 +17232,23 @@
   ],
   "reportes": [],
   "gap": {
-   "cuando": "09:21",
-   "lado": 1,
-   "mes_pct": 0.3351573187414525,
-   "ayer_pct": -0.052045526139177234,
+   "cuando": "9:28",
+   "lado": 1.0,
+   "mes_pct": 0.4172,
+   "ayer_pct": -0.052,
    "ganador": false,
    "enviado": false
   },
-  "avisos": [],
+  "avisos": [
+   {
+    "hora": "09:30",
+    "texto": "GAP continuación CALL"
+   },
+   {
+    "hora": "09:32",
+    "texto": "Toque Magnífico CALL"
+   }
+  ],
   "rebote": null,
   "rebote_dia": [
    "de lunes para martes",
