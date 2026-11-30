@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30 16:22",
+ "actualizado": "2026-11-30 16:28",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17446,7 +17446,7 @@
     "mes_pct": 0.1736,
     "hoy_pct": 0.5605,
     "lado": 1,
-    "cuando": "30/11 16:22",
+    "cuando": "30/11 16:27",
     "continuacion": true,
     "ganador": true
    }
