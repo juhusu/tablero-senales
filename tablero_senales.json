@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30 12:06",
+ "actualizado": "2026-11-30 16:22",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17201,22 +17201,22 @@
    "fecha": "2026-11-30",
    "senal": "BUY BUY & SELL SELL CALL",
    "lado": "CALL",
-   "resultado": null,
-   "detalle": "12:00 · SPX CALL 7360 a 4.80 · TP 5.60 · pendiente",
-   "maximo": null,
+   "resultado": "G",
+   "detalle": "12:00 · SPX CALL 7360 a 4.80 · TP 5.60 · +15% a las 12:09 · +$790 con 10 contratos",
+   "maximo": 15.0,
    "unidad": "opción",
    "minimo": -25.0,
    "strike": 7360.0,
    "entrada": 4.8,
    "entro": "12:00:16",
-   "venta": null,
-   "usd_10": null,
+   "venta": "12:09",
+   "usd_10": 790,
    "tp_fijo": 15,
    "contra": -25.0,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
-   "minutos": null,
-   "en_curso": true,
+   "max_sin_tp": 258.3,
+   "hora_max_sin_tp": "13:19",
+   "minutos": 9,
+   "en_curso": false,
    "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
    "activo": "QQQ",
    "activos": [
@@ -17265,6 +17265,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "11:10:23",
    "venta": "11:39",
+   "max_sin_tp": 21.5,
+   "hora_max_sin_tp": "11:44",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17290,6 +17292,8 @@
    "entro": "10:00:24",
    "activo": "SPX",
    "venta": "10:15",
+   "max_sin_tp": 26.3,
+   "hora_max_sin_tp": "10:33",
    "activos": [
     "SPX"
    ],
@@ -17313,6 +17317,8 @@
    "entro": "09:32:15",
    "activo": "TSLA",
    "venta": "09:32",
+   "max_sin_tp": 65.2,
+   "hora_max_sin_tp": "09:54",
    "activos": [
     "TSLA"
    ],
@@ -17334,8 +17340,8 @@
    "venta": "11:01:34",
    "minutos": 11,
    "contra": -33.9,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 126.2,
+   "hora_max_sin_tp": "15:52",
    "en_curso": false,
    "fuente": "Schwab (cadena del SPX cada 15 s)",
    "activo": "SPX",
@@ -17360,6 +17366,8 @@
    "entrada": 3.0,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:19",
+   "max_sin_tp": 6.3,
+   "hora_max_sin_tp": "15:52",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17409,7 +17417,12 @@
     "texto": "Heikin Ashi PUT"
    }
   ],
-  "rebote": null,
+  "rebote": {
+   "senal": false,
+   "razon_vol": 2.68,
+   "pos_rango": 0.476,
+   "roja": true
+  },
   "rebote_dia": [
    "de lunes para martes",
    4,
@@ -17429,7 +17442,14 @@
      "texto": "JOLTS (ofertas de empleo) (octubre)"
     }
    ],
-   "gap": null
+   "gap": {
+    "mes_pct": 0.1736,
+    "hoy_pct": 0.5605,
+    "lado": 1,
+    "cuando": "30/11 16:22",
+    "continuacion": true,
+    "ganador": true
+   }
   }
  }
 }
