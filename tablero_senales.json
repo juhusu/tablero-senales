@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30 09:37",
+ "actualizado": "2026-11-30 09:46",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17199,13 +17199,36 @@
   },
   {
    "fecha": "2026-11-30",
+   "senal": "GAP continuación GANADOR",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "9:30 · GAP +0.42% · ayer +1.60%",
+   "maximo": 42.0,
+   "unidad": "opción",
+   "minimo": -16.4,
+   "contra": -3.6,
+   "minutos": 1.5,
+   "strike": 733.0,
+   "entrada": 2.74,
+   "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "entro": "09:30",
+   "horas_calc": true,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-11-30",
    "senal": "Opening Eyes (motor) TSLA",
    "lado": "PUT",
    "resultado": "G",
    "detalle": "09:32 · PUT 412.5 al ask 5.60",
    "maximo": 38.4,
    "unidad": "opción",
-   "minimo": 4.5,
+   "minimo": -44.6,
    "contra": 0.0,
    "minutos": 1.9,
    "strike": 412.5,
@@ -17230,7 +17253,15 @@
     "texto": "PMI de Chicago (MNI)"
    }
   ],
-  "reportes": [],
+  "reportes": [
+   {
+    "hora": "09:45",
+    "datos": "PMI de Chicago",
+    "mov": 0.1021,
+    "direccion": "arriba",
+    "cifras": {}
+   }
+  ],
   "gap": {
    "cuando": "9:28",
    "lado": 1.0,
