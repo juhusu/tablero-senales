@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30 10:47",
+ "actualizado": "2026-11-30 12:06",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17199,6 +17199,35 @@
   },
   {
    "fecha": "2026-11-30",
+   "senal": "BUY BUY & SELL SELL CALL",
+   "lado": "CALL",
+   "resultado": null,
+   "detalle": "12:00 · SPX CALL 7360 a 4.80 · TP 5.60 · pendiente",
+   "maximo": null,
+   "unidad": "opción",
+   "minimo": -25.0,
+   "strike": 7360.0,
+   "entrada": 4.8,
+   "entro": "12:00:16",
+   "venta": null,
+   "usd_10": null,
+   "tp_fijo": 15,
+   "contra": -25.0,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": null,
+   "en_curso": true,
+   "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
+   "activo": "QQQ",
+   "activos": [
+    "QQQ",
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-11-30",
    "senal": "GAP continuación GANADOR",
    "lado": "CALL",
    "resultado": "G",
@@ -17215,6 +17244,30 @@
    "horas_calc": true,
    "activo": "SPX",
    "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-11-30",
+   "senal": "Heikin Ashi PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "11:10 · PUT 733 al ask 1.72",
+   "maximo": 18.0,
+   "unidad": "opción",
+   "minimo": -48.3,
+   "contra": -48.3,
+   "minutos": 29.2,
+   "strike": 733.0,
+   "entrada": 1.72,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "11:10:23",
+   "venta": "11:39",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
     "SPX"
    ],
    "semana": "2026-11-30",
@@ -17265,6 +17318,55 @@
    ],
    "semana": "2026-11-30",
    "dia_semana": 0
+  },
+  {
+   "fecha": "2026-11-30",
+   "senal": "Rebote EMA 9 (5 min)",
+   "lado": "CALL",
+   "resultado": "P",
+   "detalle": "10:45 · vela de 5 min que cerró 10:50 · SPX CALL 7335 al ask 16.80 (10:50:15) · -35% a las 11:01:34 a 10.80",
+   "maximo": 23.8,
+   "unidad": "opción",
+   "minimo": -35.7,
+   "strike": 7335,
+   "entrada": 16.8,
+   "entro": "10:50:15",
+   "venta": "11:01:34",
+   "minutos": 11,
+   "contra": -33.9,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "en_curso": false,
+   "fuente": "Schwab (cadena del SPX cada 15 s)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-11-30",
+   "senal": "Toque Magnífico",
+   "lado": "CALL",
+   "resultado": "P",
+   "detalle": "09:31 · 5 grandes · CALL 734 al ask 3.00",
+   "maximo": -1.7,
+   "unidad": "opción",
+   "minimo": -48.0,
+   "contra": -19.0,
+   "minutos": 4.2,
+   "strike": 734.0,
+   "entrada": 3.0,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:32:19",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 0
   }
  ],
  "hoy": {
@@ -17301,6 +17403,10 @@
    {
     "hora": "09:32",
     "texto": "Toque Magnífico CALL"
+   },
+   {
+    "hora": "11:10",
+    "texto": "Heikin Ashi PUT"
    }
   ],
   "rebote": null,
