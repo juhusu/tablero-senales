@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30 20:03",
+ "actualizado": "2026-12-01 00:04",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17378,78 +17378,40 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-11-30",
-  "dia_semana": 0,
+  "fecha": "2026-12-01",
+  "dia_semana": 1,
   "eventos": [
    {
-    "hora": "09:45",
-    "texto": "PMI de Chicago (MNI)"
-   }
-  ],
-  "reportes": [
+    "hora": "10:00",
+    "texto": "ISM manufacturero"
+   },
    {
-    "hora": "09:45",
-    "datos": "PMI de Chicago",
-    "mov": 0.1021,
-    "direccion": "arriba",
-    "cifras": {}
+    "hora": "10:00",
+    "texto": "JOLTS (ofertas de empleo) (octubre)"
    }
   ],
+  "reportes": [],
   "gap": {
-   "cuando": "9:28",
-   "lado": 1.0,
-   "mes_pct": 0.4172,
-   "ayer_pct": -0.052,
-   "ganador": false,
+   "cuando": "00:04",
+   "lado": 1,
+   "mes_pct": 0.25524963414218504,
+   "ayer_pct": 0.5604659129839096,
+   "ganador": true,
    "enviado": false
   },
-  "avisos": [
-   {
-    "hora": "09:30",
-    "texto": "GAP continuación CALL"
-   },
-   {
-    "hora": "09:32",
-    "texto": "Toque Magnífico CALL"
-   },
-   {
-    "hora": "11:10",
-    "texto": "Heikin Ashi PUT"
-   }
-  ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 2.68,
-   "pos_rango": 0.476,
-   "roja": true
-  },
+  "avisos": [],
+  "rebote": null,
   "rebote_dia": [
-   "de lunes para martes",
-   4,
+   "de martes para miércoles",
+   6,
    9
   ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-01",
-   "dia_semana": 1,
-   "eventos": [
-    {
-     "hora": "10:00",
-     "texto": "ISM manufacturero"
-    },
-    {
-     "hora": "10:00",
-     "texto": "JOLTS (ofertas de empleo) (octubre)"
-    }
-   ],
-   "gap": {
-    "mes_pct": 0.177,
-    "hoy_pct": 0.5605,
-    "lado": 1,
-    "cuando": "30/11 20:03",
-    "continuacion": true,
-    "ganador": true
-   }
+   "fecha": "2026-12-02",
+   "dia_semana": 2,
+   "eventos": [],
+   "gap": null
   }
  }
 }
