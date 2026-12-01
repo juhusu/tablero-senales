@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01 12:08",
+ "actualizado": "2026-12-01 16:22",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17415,9 +17415,38 @@
    "usd_10": 590,
    "tp_fijo": 15,
    "contra": -2.6,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 250.0,
+   "hora_max_sin_tp": "10:56",
    "minutos": 1,
+   "en_curso": false,
+   "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
+   "activo": "QQQ",
+   "activos": [
+    "QQQ",
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-01",
+   "senal": "BUY BUY & SELL SELL PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "12:10 · SPX PUT 7375 a 4.60 · TP 5.30 · +15% a las 12:15 · +$690 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -43.5,
+   "strike": 7375.0,
+   "entrada": 4.6,
+   "entro": "12:10:15",
+   "venta": "12:15",
+   "usd_10": 690,
+   "tp_fijo": 15,
+   "contra": -19.6,
+   "max_sin_tp": 32.6,
+   "hora_max_sin_tp": "12:20",
+   "minutos": 5,
    "en_curso": false,
    "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
    "activo": "QQQ",
@@ -17519,6 +17548,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "11:30:21",
    "venta": "11:31",
+   "max_sin_tp": 54.2,
+   "hora_max_sin_tp": "11:37",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17544,6 +17575,8 @@
    "entro": "10:05:23",
    "activo": "SPX",
    "venta": "10:09",
+   "max_sin_tp": 95.4,
+   "hora_max_sin_tp": "10:15",
    "activos": [
     "SPX"
    ],
@@ -17566,6 +17599,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:31:24",
    "activo": "TSLA",
+   "max_sin_tp": -4.3,
+   "hora_max_sin_tp": "09:32",
    "activos": [
     "TSLA"
    ],
@@ -17588,8 +17623,8 @@
    "usd_10": 2790,
    "tp_fijo": 15,
    "contra": -2.7,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 105.5,
+   "hora_max_sin_tp": "15:49",
    "minutos": 1,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -17615,8 +17650,8 @@
    "usd_10": 2090,
    "tp_fijo": 15,
    "contra": -28.3,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 57.2,
+   "hora_max_sin_tp": "10:57",
    "minutos": 10,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -17642,8 +17677,8 @@
    "usd_10": 690,
    "tp_fijo": 15,
    "contra": -7.0,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 158.1,
+   "hora_max_sin_tp": "10:56",
    "minutos": 1,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -17669,8 +17704,8 @@
    "usd_10": 790,
    "tp_fijo": 15,
    "contra": -37.2,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 93.6,
+   "hora_max_sin_tp": "10:56",
    "minutos": 10,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -17725,7 +17760,12 @@
     "texto": "Heikin Ashi PUT"
    }
   ],
-  "rebote": null,
+  "rebote": {
+   "senal": false,
+   "razon_vol": 2.65,
+   "pos_rango": 0.837,
+   "roja": true
+  },
   "rebote_dia": [
    "de martes para miércoles",
    6,
@@ -17736,7 +17776,14 @@
    "fecha": "2026-12-02",
    "dia_semana": 2,
    "eventos": [],
-   "gap": null
+   "gap": {
+    "mes_pct": -0.0236,
+    "hoy_pct": 0.913,
+    "lado": -1,
+    "cuando": "01/12 16:21",
+    "continuacion": false,
+    "ganador": true
+   }
   }
  }
 }
