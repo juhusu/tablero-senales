@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 09:24",
+ "actualizado": "2026-12-02 09:39",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17687,6 +17687,32 @@
    ],
    "semana": "2026-11-30",
    "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-02",
+   "senal": "Bollinger SPX Charlatan",
+   "lado": "PUT",
+   "resultado": null,
+   "detalle": "09:37 · SPXW PUT 7330 a 4.40 (09:37:16) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.09%",
+   "maximo": null,
+   "unidad": "opción",
+   "minimo": -9.1,
+   "strike": 7330.0,
+   "entrada": 4.4,
+   "entro": "09:37:16",
+   "venta": "",
+   "minutos": null,
+   "en_curso": true,
+   "contra": -9.1,
+   "max_sin_tp": 0.0,
+   "hora_max_sin_tp": "09:38",
+   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 2
   }
  ],
  "hoy": {
@@ -17695,10 +17721,10 @@
   "eventos": [],
   "reportes": [],
   "gap": {
-   "cuando": "09:24",
-   "lado": -1,
-   "mes_pct": -0.04718411917360443,
-   "ayer_pct": 0.9130055597950326,
+   "cuando": "9:28",
+   "lado": -1.0,
+   "mes_pct": -0.0944,
+   "ayer_pct": 0.913,
    "ganador": true,
    "enviado": false
   },
