@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 12:06",
+ "actualizado": "2026-12-03 16:21",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17822,9 +17822,9 @@
    "fecha": "2026-12-02",
    "senal": "Rectángulo (amigo)",
    "lado": "PUT",
-   "resultado": null,
-   "detalle": "16:00 · falta la apertura siguiente",
-   "maximo": null,
+   "resultado": "G",
+   "detalle": "16:00 · GAP siguiente -0.77%",
+   "maximo": 0.8,
    "unidad": "GAP",
    "minimo": null,
    "activo": "SPX",
@@ -18054,22 +18054,22 @@
    "fecha": "2026-12-03",
    "senal": "BUY BUY & SELL SELL CALL",
    "lado": "CALL",
-   "resultado": null,
-   "detalle": "11:50 · SPX CALL 7430 a 4.20 · TP 4.90 · pendiente",
-   "maximo": null,
+   "resultado": "G",
+   "detalle": "11:50 · SPX CALL 7430 a 4.20 · TP 4.90 · +15% a las 12:50 · +$690 con 10 contratos",
+   "maximo": 15.0,
    "unidad": "opción",
-   "minimo": -42.9,
+   "minimo": -48.8,
    "strike": 7430.0,
    "entrada": 4.2,
    "entro": "11:50:16",
-   "venta": null,
-   "usd_10": null,
+   "venta": "12:50",
+   "usd_10": 690,
    "tp_fijo": 15,
-   "contra": -42.9,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
-   "minutos": null,
-   "en_curso": true,
+   "contra": -57.1,
+   "max_sin_tp": 31.0,
+   "hora_max_sin_tp": "12:50",
+   "minutos": 60,
+   "en_curso": false,
    "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
    "activo": "QQQ",
    "activos": [
@@ -18098,6 +18098,22 @@
    "max_sin_tp": 54.5,
    "hora_max_sin_tp": "10:04",
    "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
+   "senal": "GAP bajista (amigo)",
+   "lado": "PUT",
+   "resultado": null,
+   "detalle": "16:00 · falta la apertura siguiente",
+   "maximo": null,
+   "unidad": "GAP",
+   "minimo": null,
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -18145,6 +18161,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:50:17",
    "venta": "10:50",
+   "max_sin_tp": 19.4,
+   "hora_max_sin_tp": "10:50",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -18169,6 +18187,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:56:27",
    "activo": "SPX",
+   "max_sin_tp": 154.9,
+   "hora_max_sin_tp": "12:50",
    "activos": [
     "SPX"
    ],
@@ -18192,6 +18212,8 @@
    "entro": "09:33:24",
    "activo": "TSLA",
    "venta": "09:47",
+   "max_sin_tp": 75.0,
+   "hora_max_sin_tp": "11:49",
    "activos": [
     "TSLA"
    ],
@@ -18213,8 +18235,8 @@
    "venta": "12:02:19",
    "minutos": 37,
    "contra": -20.7,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 72.4,
+   "hora_max_sin_tp": "12:50",
    "en_curso": false,
    "fuente": "Schwab (cadena del SPX cada 15 s)",
    "activo": "SPX",
@@ -18261,7 +18283,12 @@
     "texto": "Heikin Ashi PUT"
    }
   ],
-  "rebote": null,
+  "rebote": {
+   "senal": false,
+   "razon_vol": 1.91,
+   "pos_rango": 0.784,
+   "roja": false
+  },
   "rebote_dia": [
    "de jueves para viernes",
    14,
@@ -18281,7 +18308,14 @@
      "texto": "Sentimiento Univ. de Michigan (preliminar)"
     }
    ],
-   "gap": null
+   "gap": {
+    "mes_pct": 0.0843,
+    "hoy_pct": 0.0527,
+    "lado": 1,
+    "cuando": "03/12 16:21",
+    "continuacion": true,
+    "ganador": false
+   }
   }
  }
 }
