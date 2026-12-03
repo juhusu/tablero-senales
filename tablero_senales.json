@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 09:47",
+ "actualizado": "2026-12-03 10:46",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18052,6 +18052,32 @@
   },
   {
    "fecha": "2026-12-03",
+   "senal": "Bollinger SPX Charlatan",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "09:58 · SPXW PUT 7320 a 4.40 (09:58:27) · +35% a las 10:03 (provisorio, con la cadena del motor) · se mide de madrugada con Tastytrade · VWAP SPY en contra -0.23%",
+   "maximo": 35.0,
+   "unidad": "opción",
+   "minimo": -29.5,
+   "strike": 7320.0,
+   "entrada": 4.4,
+   "entro": "09:58:27",
+   "venta": "10:03",
+   "minutos": 5,
+   "en_curso": false,
+   "contra": -13.6,
+   "max_sin_tp": 54.5,
+   "hora_max_sin_tp": "10:04",
+   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
    "senal": "GAP continuación",
    "lado": "PUT",
    "resultado": "P",
@@ -18076,20 +18102,43 @@
   },
   {
    "fecha": "2026-12-03",
-   "senal": "Opening Eyes (motor) TSLA",
+   "senal": "Opening Eyes (motor) SPX",
    "lado": "CALL",
    "resultado": "P",
+   "detalle": "09:56 · CALL 738 al ask 1.62",
+   "maximo": 3.7,
+   "unidad": "opción",
+   "minimo": -40.1,
+   "contra": -9.3,
+   "minutos": 0.8,
+   "strike": 738.0,
+   "entrada": 1.62,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:56:27",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
+   "senal": "Opening Eyes (motor) TSLA",
+   "lado": "CALL",
+   "resultado": "G",
    "detalle": "09:33 · CALL 420 al ask 7.20",
-   "maximo": 9.0,
+   "maximo": 36.1,
    "unidad": "opción",
    "minimo": -11.8,
    "contra": -11.8,
-   "minutos": 4.9,
+   "minutos": 26.8,
    "strike": 420.0,
    "entrada": 7.2,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:33:24",
    "activo": "TSLA",
+   "venta": "09:47",
    "activos": [
     "TSLA"
    ],
@@ -18106,7 +18155,15 @@
     "texto": "ISM servicios"
    }
   ],
-  "reportes": [],
+  "reportes": [
+   {
+    "hora": "10:00",
+    "datos": "ISM servicios",
+    "mov": 0.0949,
+    "direccion": "arriba",
+    "cifras": {}
+   }
+  ],
   "gap": {
    "cuando": "9:28",
    "lado": -1.0,
