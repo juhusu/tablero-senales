@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02 20:03",
+ "actualizado": "2026-12-03 00:02",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -14797,32 +14797,6 @@
   },
   {
    "fecha": "2026-11-12",
-   "senal": "Rebote EMA 9 (5 min)",
-   "lado": "CALL",
-   "resultado": "P",
-   "detalle": "11:55 · vela de 5 min que cerró 12:00 · SPX CALL 7635 al ask 12.00 (12:00:16) · -35% a las 12:18:07 a 7.70",
-   "maximo": 4.2,
-   "unidad": "opción",
-   "minimo": -35.8,
-   "strike": 7635,
-   "entrada": 12.0,
-   "entro": "12:00:16",
-   "venta": "12:18:07",
-   "minutos": 18,
-   "contra": -35.0,
-   "max_sin_tp": 7.5,
-   "hora_max_sin_tp": "12:52",
-   "en_curso": false,
-   "fuente": "Schwab (cadena del SPX cada 15 s)",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-11-09",
-   "dia_semana": 3
-  },
-  {
-   "fecha": "2026-11-12",
    "senal": "Tridente 15 (💵💵💵) PUT",
    "lado": "PUT",
    "resultado": "G",
@@ -17719,32 +17693,6 @@
   },
   {
    "fecha": "2026-12-02",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "PUT",
-   "resultado": "G",
-   "detalle": "09:37 · SPXW PUT 7330 a 4.40 (09:37:16) · +35% a las 09:40 (provisorio, con la cadena del motor) · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.09%",
-   "maximo": 35.0,
-   "unidad": "opción",
-   "minimo": -44.3,
-   "strike": 7330.0,
-   "entrada": 4.4,
-   "entro": "09:37:16",
-   "venta": "09:40",
-   "minutos": 3,
-   "en_curso": false,
-   "contra": -11.4,
-   "max_sin_tp": 36.4,
-   "hora_max_sin_tp": "09:40",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-11-30",
-   "dia_semana": 2
-  },
-  {
-   "fecha": "2026-12-02",
    "senal": "Heikin Ashi CALL",
    "lado": "CALL",
    "resultado": "G",
@@ -18079,57 +18027,45 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-02",
-  "dia_semana": 2,
-  "eventos": [],
-  "reportes": [],
-  "gap": {
-   "cuando": "9:28",
-   "lado": -1.0,
-   "mes_pct": -0.0944,
-   "ayer_pct": 0.913,
-   "ganador": true,
-   "enviado": false
-  },
-  "avisos": [
+  "fecha": "2026-12-03",
+  "dia_semana": 3,
+  "eventos": [
    {
-    "hora": "10:30",
-    "texto": "Heikin Ashi CALL"
-   },
-   {
-    "hora": "11:30",
-    "texto": "Heikin Ashi PUT"
+    "hora": "10:00",
+    "texto": "ISM servicios"
    }
   ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 2.47,
-   "pos_rango": 0.453,
-   "roja": true
+  "reportes": [],
+  "gap": {
+   "cuando": "00:02",
+   "lado": 1,
+   "mes_pct": 0.12475554656417032,
+   "ayer_pct": -0.039160612525990235,
+   "ganador": false,
+   "enviado": false
   },
+  "avisos": [],
+  "rebote": null,
   "rebote_dia": [
-   "de miércoles para jueves",
-   13,
-   16
+   "de jueves para viernes",
+   14,
+   15
   ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-03",
-   "dia_semana": 3,
+   "fecha": "2026-12-04",
+   "dia_semana": 4,
    "eventos": [
     {
+     "hora": "08:30",
+     "texto": "Informe de empleo (nóminas no agrícolas) (noviembre)"
+    },
+    {
      "hora": "10:00",
-     "texto": "ISM servicios"
+     "texto": "Sentimiento Univ. de Michigan (preliminar)"
     }
    ],
-   "gap": {
-    "mes_pct": -0.3068,
-    "hoy_pct": -0.0392,
-    "lado": -1,
-    "cuando": "02/12 20:03",
-    "continuacion": true,
-    "ganador": false
-   }
+   "gap": null
   }
  }
 }
