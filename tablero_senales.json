@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 09:36",
+ "actualizado": "2026-12-03 09:47",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18052,15 +18052,39 @@
   },
   {
    "fecha": "2026-12-03",
+   "senal": "GAP continuación",
+   "lado": "PUT",
+   "resultado": "P",
+   "detalle": "9:30 · GAP -0.60% · ayer -0.04%",
+   "maximo": 1.0,
+   "unidad": "opción",
+   "minimo": -37.5,
+   "contra": -20.7,
+   "minutos": 2.1,
+   "strike": 736.0,
+   "entrada": 3.04,
+   "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "entro": "09:30",
+   "horas_calc": true,
+   "venta": "no llegó",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
    "senal": "Opening Eyes (motor) TSLA",
    "lado": "CALL",
    "resultado": "P",
    "detalle": "09:33 · CALL 420 al ask 7.20",
-   "maximo": 1.4,
+   "maximo": 9.0,
    "unidad": "opción",
    "minimo": -11.8,
    "contra": -11.8,
-   "minutos": 1.2,
+   "minutos": 4.9,
    "strike": 420.0,
    "entrada": 7.2,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
