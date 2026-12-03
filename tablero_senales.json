@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 09:21",
+ "actualizado": "2026-12-03 09:36",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18049,6 +18049,28 @@
    ],
    "semana": "2026-11-30",
    "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-03",
+   "senal": "Opening Eyes (motor) TSLA",
+   "lado": "CALL",
+   "resultado": "P",
+   "detalle": "09:33 · CALL 420 al ask 7.20",
+   "maximo": 1.4,
+   "unidad": "opción",
+   "minimo": -11.8,
+   "contra": -11.8,
+   "minutos": 1.2,
+   "strike": 420.0,
+   "entrada": 7.2,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:33:24",
+   "activo": "TSLA",
+   "activos": [
+    "TSLA"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
   }
  ],
  "hoy": {
@@ -18062,14 +18084,19 @@
   ],
   "reportes": [],
   "gap": {
-   "cuando": "09:21",
-   "lado": -1,
-   "mes_pct": -0.721559107154901,
-   "ayer_pct": -0.039160612525990235,
+   "cuando": "9:28",
+   "lado": -1.0,
+   "mes_pct": -0.7249,
+   "ayer_pct": -0.0392,
    "ganador": false,
    "enviado": false
   },
-  "avisos": [],
+  "avisos": [
+   {
+    "hora": "09:30",
+    "texto": "GAP continuación PUT"
+   }
+  ],
   "rebote": null,
   "rebote_dia": [
    "de jueves para viernes",
