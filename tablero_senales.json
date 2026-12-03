@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 10:46",
+ "actualizado": "2026-12-03 12:06",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18052,6 +18052,35 @@
   },
   {
    "fecha": "2026-12-03",
+   "senal": "BUY BUY & SELL SELL CALL",
+   "lado": "CALL",
+   "resultado": null,
+   "detalle": "11:50 · SPX CALL 7430 a 4.20 · TP 4.90 · pendiente",
+   "maximo": null,
+   "unidad": "opción",
+   "minimo": -42.9,
+   "strike": 7430.0,
+   "entrada": 4.2,
+   "entro": "11:50:16",
+   "venta": null,
+   "usd_10": null,
+   "tp_fijo": 15,
+   "contra": -42.9,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": null,
+   "en_curso": true,
+   "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
+   "activo": "QQQ",
+   "activos": [
+    "QQQ",
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
    "senal": "Bollinger SPX Charlatan",
    "lado": "PUT",
    "resultado": "G",
@@ -18102,6 +18131,30 @@
   },
   {
    "fecha": "2026-12-03",
+   "senal": "Heikin Ashi PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "10:50 · PUT 737 al ask 1.44",
+   "maximo": 19.4,
+   "unidad": "opción",
+   "minimo": -70.1,
+   "contra": 0.0,
+   "minutos": 0.7,
+   "strike": 737.0,
+   "entrada": 1.44,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "10:50:17",
+   "venta": "10:50",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
    "senal": "Opening Eyes (motor) SPX",
    "lado": "CALL",
    "resultado": "P",
@@ -18144,6 +18197,32 @@
    ],
    "semana": "2026-11-30",
    "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
+   "senal": "Rebote EMA 9 (5 min)",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "11:20 · vela de 5 min que cerró 11:25 · SPX CALL 7405 al ask 11.60 (11:25:16) · +35% (bid 15.70) a las 12:02:19",
+   "maximo": 35.3,
+   "unidad": "opción",
+   "minimo": -20.7,
+   "strike": 7405,
+   "entrada": 11.6,
+   "entro": "11:25:16",
+   "venta": "12:02:19",
+   "minutos": 37,
+   "contra": -20.7,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "en_curso": false,
+   "fuente": "Schwab (cadena del SPX cada 15 s)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
   }
  ],
  "hoy": {
@@ -18176,6 +18255,10 @@
    {
     "hora": "09:30",
     "texto": "GAP continuación PUT"
+   },
+   {
+    "hora": "10:50",
+    "texto": "Heikin Ashi PUT"
    }
   ],
   "rebote": null,
