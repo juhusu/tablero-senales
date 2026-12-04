@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 08:04",
+ "actualizado": "2026-12-04 09:24",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18259,11 +18259,22 @@
     "texto": "Sentimiento Univ. de Michigan (preliminar)"
    }
   ],
-  "reportes": [],
+  "reportes": [
+   {
+    "hora": "08:30",
+    "datos": "Informe de empleo",
+    "mov": 0.295,
+    "direccion": "arriba",
+    "cifras": {
+     "Empleos nuevos (miles)": "-6",
+     "Desempleo": "4.0%"
+    }
+   }
+  ],
   "gap": {
-   "cuando": "08:04",
+   "cuando": "09:24",
    "lado": -1,
-   "mes_pct": -0.5630478759271695,
+   "mes_pct": -0.6439649359406663,
    "ayer_pct": 0.052684903748723144,
    "ganador": false,
    "enviado": false
