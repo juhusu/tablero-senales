@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 00:10",
+ "actualizado": "2026-12-04 03:33",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18081,6 +18081,31 @@
   },
   {
    "fecha": "2026-12-03",
+   "senal": "Bollinger SPX Charlatan",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "09:58 · SPXW PUT 7320 a 4.20 (09:58, vela de 1 min) · vendió 10:03 a 5.70 = +35% sobre el promedio 4.20 · VWAP SPY en contra -0.23%",
+   "maximo": 35.7,
+   "unidad": "opción",
+   "minimo": -9.5,
+   "contra": 0.0,
+   "minutos": 5.0,
+   "strike": 7320.0,
+   "venta": "10:03",
+   "entro": "09:58:15",
+   "max_sin_tp": 66.7,
+   "hora_max_sin_tp": "10:04",
+   "entrada": 4.2,
+   "fuente": "Tastytrade (velas de 1 min de la opción SPX)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
    "senal": "GAP bajista (amigo)",
    "lado": "PUT",
    "resultado": null,
@@ -18236,9 +18261,9 @@
   ],
   "reportes": [],
   "gap": {
-   "cuando": "00:10",
+   "cuando": "03:33",
    "lado": -1,
-   "mes_pct": -0.9743762643290577,
+   "mes_pct": -1.0080917060013461,
    "ayer_pct": 0.052684903748723144,
    "ganador": false,
    "enviado": false
