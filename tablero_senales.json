@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03 20:01",
+ "actualizado": "2026-12-04 00:10",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18081,32 +18081,6 @@
   },
   {
    "fecha": "2026-12-03",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "PUT",
-   "resultado": "G",
-   "detalle": "09:58 · SPXW PUT 7320 a 4.40 (09:58:27) · +35% a las 10:03 (provisorio, con la cadena del motor) · se mide de madrugada con Tastytrade · VWAP SPY en contra -0.23%",
-   "maximo": 35.0,
-   "unidad": "opción",
-   "minimo": -29.5,
-   "strike": 7320.0,
-   "entrada": 4.4,
-   "entro": "09:58:27",
-   "venta": "10:03",
-   "minutos": 5,
-   "en_curso": false,
-   "contra": -13.6,
-   "max_sin_tp": 54.5,
-   "hora_max_sin_tp": "10:04",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-11-30",
-   "dia_semana": 3
-  },
-  {
-   "fecha": "2026-12-03",
    "senal": "GAP bajista (amigo)",
    "lado": "PUT",
    "resultado": null,
@@ -18248,74 +18222,40 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-03",
-  "dia_semana": 3,
+  "fecha": "2026-12-04",
+  "dia_semana": 4,
   "eventos": [
    {
-    "hora": "10:00",
-    "texto": "ISM servicios"
-   }
-  ],
-  "reportes": [
+    "hora": "08:30",
+    "texto": "Informe de empleo (nóminas no agrícolas) (noviembre)"
+   },
    {
     "hora": "10:00",
-    "datos": "ISM servicios",
-    "mov": 0.0949,
-    "direccion": "arriba",
-    "cifras": {}
+    "texto": "Sentimiento Univ. de Michigan (preliminar)"
    }
   ],
+  "reportes": [],
   "gap": {
-   "cuando": "9:28",
-   "lado": -1.0,
-   "mes_pct": -0.7249,
-   "ayer_pct": -0.0392,
+   "cuando": "00:10",
+   "lado": -1,
+   "mes_pct": -0.9743762643290577,
+   "ayer_pct": 0.052684903748723144,
    "ganador": false,
    "enviado": false
   },
-  "avisos": [
-   {
-    "hora": "09:30",
-    "texto": "GAP continuación PUT"
-   },
-   {
-    "hora": "10:50",
-    "texto": "Heikin Ashi PUT"
-   }
-  ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 1.91,
-   "pos_rango": 0.784,
-   "roja": false
-  },
+  "avisos": [],
+  "rebote": null,
   "rebote_dia": [
-   "de jueves para viernes",
-   14,
-   15
+   "de viernes para lunes",
+   6,
+   7
   ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-04",
-   "dia_semana": 4,
-   "eventos": [
-    {
-     "hora": "08:30",
-     "texto": "Informe de empleo (nóminas no agrícolas) (noviembre)"
-    },
-    {
-     "hora": "10:00",
-     "texto": "Sentimiento Univ. de Michigan (preliminar)"
-    }
-   ],
-   "gap": {
-    "mes_pct": -0.0607,
-    "hoy_pct": 0.0527,
-    "lado": -1,
-    "cuando": "03/12 20:01",
-    "continuacion": false,
-    "ganador": false
-   }
+   "fecha": "2026-12-07",
+   "dia_semana": 0,
+   "eventos": [],
+   "gap": null
   }
  }
 }
