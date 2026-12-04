@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 09:50",
+ "actualizado": "2026-12-04 10:53",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18247,6 +18247,32 @@
   },
   {
    "fecha": "2026-12-04",
+   "senal": "Bollinger SPX Charlatan",
+   "lado": "PUT",
+   "resultado": null,
+   "detalle": "10:09 · SPXW PUT 7215 a 4.40 (10:09:15) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.55% · PUT tarde de 2da salida",
+   "maximo": null,
+   "unidad": "opción",
+   "minimo": -44.3,
+   "strike": 7215.0,
+   "entrada": 4.4,
+   "entro": "10:09:15",
+   "venta": "",
+   "minutos": null,
+   "en_curso": true,
+   "contra": -44.3,
+   "max_sin_tp": -2.3,
+   "hora_max_sin_tp": "10:09",
+   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
    "senal": "GAP Ruptura",
    "lado": "PUT",
    "resultado": "G",
@@ -18274,15 +18300,39 @@
   },
   {
    "fecha": "2026-12-04",
+   "senal": "Heikin Ashi CALL",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "10:10 · CALL 731 al ask 2.60",
+   "maximo": 36.9,
+   "unidad": "opción",
+   "minimo": -20.8,
+   "contra": -7.7,
+   "minutos": 7.2,
+   "strike": 731.0,
+   "entrada": 2.6,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "10:10:18",
+   "venta": "10:10",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
    "senal": "Opening Eyes (motor) TSLA",
    "lado": "PUT",
    "resultado": "G",
    "detalle": "09:42 · PUT 420 al ask 3.65",
-   "maximo": 27.4,
+   "maximo": 189.0,
    "unidad": "opción",
    "minimo": -9.6,
    "contra": -9.6,
-   "minutos": 3.0,
+   "minutos": 23.1,
    "strike": 420.0,
    "entrada": 3.65,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
@@ -18303,7 +18353,7 @@
    "detalle": "09:45 · vela 09:30 · SPX PUT 7350 a 23.10 · TP 26.60 · +15% a las 09:47 · +$3.490 con 10 contratos",
    "maximo": 15.0,
    "unidad": "opción",
-   "minimo": -2.2,
+   "minimo": -12.1,
    "strike": 7350.0,
    "entrada": 23.1,
    "entro": "09:45",
@@ -18330,7 +18380,7 @@
    "detalle": "09:45 · vela 09:30 · SPX PUT 7275 a 4.60 · TP 5.30 · +15% a las 09:45 · +$690 con 10 contratos",
    "maximo": 15.0,
    "unidad": "opción",
-   "minimo": -4.3,
+   "minimo": -17.4,
    "strike": 7275.0,
    "entrada": 4.6,
    "entro": "09:45",
@@ -18373,6 +18423,13 @@
      "Empleos nuevos (miles)": "-6",
      "Desempleo": "4.0%"
     }
+   },
+   {
+    "hora": "10:00",
+    "datos": "Michigan preliminar",
+    "mov": -0.0918,
+    "direccion": "abajo",
+    "cifras": {}
    }
   ],
   "gap": {
@@ -18383,7 +18440,12 @@
    "ganador": false,
    "enviado": false
   },
-  "avisos": [],
+  "avisos": [
+   {
+    "hora": "10:10",
+    "texto": "Heikin Ashi CALL"
+   }
+  ],
   "rebote": null,
   "rebote_dia": [
    "de viernes para lunes",
