@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 12:10",
+ "actualizado": "2026-12-04 16:23",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18108,9 +18108,9 @@
    "fecha": "2026-12-03",
    "senal": "GAP bajista (amigo)",
    "lado": "PUT",
-   "resultado": null,
-   "detalle": "16:00 · falta la apertura siguiente",
-   "maximo": null,
+   "resultado": "G",
+   "detalle": "16:00 · GAP siguiente -0.67%",
+   "maximo": 0.7,
    "unidad": "GAP",
    "minimo": null,
    "activo": "SPX",
@@ -18260,7 +18260,7 @@
    "venta": "",
    "minutos": null,
    "en_curso": true,
-   "contra": -44.3,
+   "contra": -92.0,
    "max_sin_tp": -2.3,
    "hora_max_sin_tp": "10:09",
    "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
@@ -18287,10 +18287,26 @@
    "usd_10": 160,
    "tp_fijo": 15,
    "contra": 0.0,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 623.8,
+   "hora_max_sin_tp": "15:28",
    "minutos": 0,
    "fuente": "Schwab cadena XSP (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
+   "senal": "GAP bajista (amigo)",
+   "lado": "PUT",
+   "resultado": null,
+   "detalle": "16:00 · falta la apertura siguiente",
+   "maximo": null,
+   "unidad": "GAP",
+   "minimo": null,
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -18314,6 +18330,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:10:18",
    "venta": "10:10",
+   "max_sin_tp": 36.9,
+   "hora_max_sin_tp": "10:17",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -18339,6 +18357,8 @@
    "entro": "09:42:17",
    "activo": "TSLA",
    "venta": "09:44",
+   "max_sin_tp": 200.0,
+   "hora_max_sin_tp": "15:26",
    "activos": [
     "TSLA"
    ],
@@ -18349,21 +18369,21 @@
    "fecha": "2026-12-04",
    "senal": "Tridente 15 (💵💵💵) CALL",
    "lado": "CALL",
-   "resultado": null,
-   "detalle": "12:00 · vela 11:45 · SPX CALL 7335 a 13.50 · TP 15.60 · pendiente",
+   "resultado": "P",
+   "detalle": "12:00 · vela 11:45 · SPX CALL 7335 a 13.50 · TP 15.60 · 15:55 · −$13.510 con 10 contratos",
    "maximo": null,
    "unidad": "opción",
-   "minimo": -34.8,
+   "minimo": -51.9,
    "strike": 7335.0,
    "entrada": 13.5,
    "entro": "12:00",
-   "venta": null,
-   "usd_10": null,
+   "venta": "15:55",
+   "usd_10": -13510,
    "tp_fijo": 15,
-   "contra": -23.0,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
-   "minutos": null,
+   "contra": -99.6,
+   "max_sin_tp": 8.1,
+   "hora_max_sin_tp": "12:00",
+   "minutos": 235,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
    "activos": [
@@ -18401,23 +18421,50 @@
   },
   {
    "fecha": "2026-12-04",
+   "senal": "Tridente 15 (💵💵💵) PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "12:45 · vela 12:30 · SPX PUT 7310 a 11.60 · TP 13.40 · +15% a las 12:49 · +$1.790 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -19.8,
+   "strike": 7310.0,
+   "entrada": 11.6,
+   "entro": "12:45",
+   "venta": "12:49",
+   "usd_10": 1790,
+   "tp_fijo": 15,
+   "contra": -6.9,
+   "max_sin_tp": 244.8,
+   "hora_max_sin_tp": "15:25",
+   "minutos": 4,
+   "fuente": "Schwab cadena (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
    "senal": "Tridente 15 CALL",
    "lado": "CALL",
-   "resultado": null,
-   "detalle": "12:00 · vela 11:45 · SPX CALL 7360 a 4.40 · TP 5.10 · pendiente",
+   "resultado": "P",
+   "detalle": "12:00 · vela 11:45 · SPX CALL 7360 a 4.40 · TP 5.10 · 15:55 · −$4.410 con 10 contratos",
    "maximo": null,
    "unidad": "opción",
-   "minimo": -43.2,
+   "minimo": -64.8,
    "strike": 7360.0,
    "entrada": 4.4,
    "entro": "12:00",
-   "venta": null,
-   "usd_10": null,
+   "venta": "15:55",
+   "usd_10": -4410,
    "tp_fijo": 15,
-   "contra": -31.8,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
-   "minutos": null,
+   "contra": -98.9,
+   "max_sin_tp": 11.4,
+   "hora_max_sin_tp": "12:00",
+   "minutos": 235,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
    "activos": [
@@ -18445,6 +18492,33 @@
    "max_sin_tp": 215.2,
    "hora_max_sin_tp": "10:09",
    "minutos": 0,
+   "fuente": "Schwab cadena (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
+   "senal": "Tridente 15 PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "12:45 · vela 12:30 · SPX PUT 7285 a 4.30 · TP 5.00 · +15% a las 12:49 · +$690 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -27.9,
+   "strike": 7285.0,
+   "entrada": 4.3,
+   "entro": "12:45",
+   "venta": "12:49",
+   "usd_10": 690,
+   "tp_fijo": 15,
+   "contra": -11.6,
+   "max_sin_tp": 344.2,
+   "hora_max_sin_tp": "15:25",
+   "minutos": 4,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
    "activos": [
@@ -18500,7 +18574,12 @@
     "texto": "Heikin Ashi CALL"
    }
   ],
-  "rebote": null,
+  "rebote": {
+   "senal": false,
+   "razon_vol": 2.29,
+   "pos_rango": 0.232,
+   "roja": false
+  },
   "rebote_dia": [
    "de viernes para lunes",
    6,
@@ -18511,7 +18590,14 @@
    "fecha": "2026-12-07",
    "dia_semana": 0,
    "eventos": [],
-   "gap": null
+   "gap": {
+    "mes_pct": -0.0377,
+    "hoy_pct": -1.4758,
+    "lado": -1,
+    "cuando": "04/12 16:23",
+    "continuacion": false,
+    "ganador": true
+   }
   }
  }
 }
