@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 09:24",
+ "actualizado": "2026-12-04 09:41",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18244,6 +18244,33 @@
    ],
    "semana": "2026-11-30",
    "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-04",
+   "senal": "GAP Ruptura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "09:30 · XSP PUT 735 a 1.05 · +15% a las 09:30 · +$160 con 10 contratos · abrió 7351.69, línea 7393.99",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": 0.0,
+   "strike": 735.0,
+   "entrada": 1.05,
+   "entro": "09:30",
+   "venta": "09:30",
+   "usd_10": 160,
+   "tp_fijo": 15,
+   "contra": 0.0,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 0,
+   "fuente": "Schwab cadena XSP (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
   }
  ],
  "hoy": {
@@ -18272,10 +18299,10 @@
    }
   ],
   "gap": {
-   "cuando": "09:24",
-   "lado": -1,
-   "mes_pct": -0.6439649359406663,
-   "ayer_pct": 0.052684903748723144,
+   "cuando": "9:28",
+   "lado": -1.0,
+   "mes_pct": -0.6271,
+   "ayer_pct": 0.0527,
    "ganador": false,
    "enviado": false
   },
