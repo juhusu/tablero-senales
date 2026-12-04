@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 09:41",
+ "actualizado": "2026-12-04 09:50",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -18265,6 +18265,83 @@
    "hora_max_sin_tp": "",
    "minutos": 0,
    "fuente": "Schwab cadena XSP (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
+   "senal": "Opening Eyes (motor) TSLA",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "09:42 · PUT 420 al ask 3.65",
+   "maximo": 27.4,
+   "unidad": "opción",
+   "minimo": -9.6,
+   "contra": -9.6,
+   "minutos": 3.0,
+   "strike": 420.0,
+   "entrada": 3.65,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:42:17",
+   "activo": "TSLA",
+   "venta": "09:44",
+   "activos": [
+    "TSLA"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
+   "senal": "Tridente 15 (💵💵💵) PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "09:45 · vela 09:30 · SPX PUT 7350 a 23.10 · TP 26.60 · +15% a las 09:47 · +$3.490 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -2.2,
+   "strike": 7350.0,
+   "entrada": 23.1,
+   "entro": "09:45",
+   "venta": "09:47",
+   "usd_10": 3490,
+   "tp_fijo": 15,
+   "contra": -2.2,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 2,
+   "fuente": "Schwab cadena (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-12-04",
+   "senal": "Tridente 15 PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "09:45 · vela 09:30 · SPX PUT 7275 a 4.60 · TP 5.30 · +15% a las 09:45 · +$690 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -4.3,
+   "strike": 7275.0,
+   "entrada": 4.6,
+   "entro": "09:45",
+   "venta": "09:45",
+   "usd_10": 690,
+   "tp_fijo": 15,
+   "contra": -4.3,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 0,
+   "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
    "activos": [
     "SPX"
