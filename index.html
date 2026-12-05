@@ -882,13 +882,16 @@ function pintar(D) {
   pctDe = (gr) => { const c = cuenta(filas.filter(f => f.grupo === gr)); return c.g + c.p ? [c.g / (c.g + c.p), c.g + c.p] : [-1, 0]; };
   [...grupos].sort((a, b) => { const x = pctDe(a), y = pctDe(b); return y[0] - x[0] || y[1] - x[1]; }).forEach((gr) => {
     const fg = filas.filter(f => f.grupo === gr); const c = cuenta(fg); const tot = c.g + c.p;
-    const mx = mediana(fg.map(f => f.maximo).filter(x => x !== null && x !== undefined)); const u = fg[0] && fg[0].unidad;
+    /* 05/12: si el grupo mezcla filas de la opción con filas medidas en el índice (Primer SALTO, 2026-02-27), el máximo
+       típico y su unidad salen solo de las de la opción. */
+    const u = (fg.find(f => f.unidad === 'opción') || fg[0] || {}).unidad;
+    const mx = mediana(fg.filter(f => f.unidad === u).map(f => f.maximo).filter(x => x !== null && x !== undefined));
     const pct = tot ? Math.round(100 * c.g / tot) : null;
     const div = document.createElement('div'); div.className = 'circ';
     div.title = 'clic para ver todas las señales';
     div.dataset.grupo = gr;
     div.innerHTML = `<h3>${vista(gr)}</h3><div class="caja"><canvas></canvas><div class="pct"><b class="${pct === null ? 'n' : pct >= 50 ? 'g' : 'p'}">${pct === null ? '—' : pct + '%'}</b>${pct === null ? '' : `<span class="cuantas">${c.g} de ${tot}</span>`}${c.n ? `<span class="porver">${c.n} por ver</span>` : ''}</div></div>`
-      + `<div class="max">${mx === null ? '' : 'máx. típico <b class="' + (mx < 0 ? 'neg' : '') + '">' + (mx > 0 ? '+' : '') + mx.toFixed(1) + '%</b>' + (u === 'opción' ? '' : u === 'SPY' ? ' SPY' : ' GAP')}</div>`
+      + `<div class="max">${mx === null ? '' : 'máx. típico <b class="' + (mx < 0 ? 'neg' : '') + '">' + (mx > 0 ? '+' : '') + mx.toFixed(1) + '%</b>' + (u === 'opción' ? '' : u === 'SPY' ? ' SPY' : u === 'SPX' ? ' SPX' : ' GAP')}</div>`
       /* 25/10: si cuenta dias con que se armo la señal, que se vea (no son una prueba) */
       + (fg.some(f => f.armado) ? `<div class="max n" title="Esos días se usaron para armar la señal: no son una prueba. La prueba es desde que se mide en vivo.">${fg.every(f => f.armado) ? 'solo días del armado' : 'incluye días del armado'}</div>` : '');
     cc.appendChild(div);
