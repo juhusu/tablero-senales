@@ -1,17 +1,18 @@
 {
- "actualizado": "2026-12-05 08:33",
+ "actualizado": "2026-12-05 08:40",
  "senales": [
   {
    "fecha": "2026-02-27",
    "senal": "Primer SALTO",
    "lado": "PUT",
    "resultado": "G",
-   "detalle": "★ 4 MEDIAS · solo índice (sin opción guardada): el SPX llegó a +1,5%",
-   "maximo": null,
+   "detalle": "★ 4 MEDIAS · PUT a las 9:30 (SPX 6.856,5) · solo índice: no hay precios guardados de la opción de esa fecha · el SPX bajó hasta 2,1% (unos 146 puntos) antes del vencimiento del 2026-03-06, sin volver al cierre de ayer",
+   "maximo": 2.1,
    "unidad": "SPX",
    "minimo": null,
    "armado": true,
    "cuatro_medias": true,
+   "fuente": "solo índice (SPX de Yahoo, 1 h): sin precios de la opción",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -5039,6 +5040,7 @@
    "minimo": null,
    "armado": true,
    "cuatro_medias": false,
+   "fuente": "opción semanal real, Tastytrade 5 min",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -6526,6 +6528,7 @@
    "minimo": null,
    "armado": true,
    "cuatro_medias": false,
+   "fuente": "opción semanal real, Tastytrade 5 min",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -8317,6 +8320,7 @@
    "minimo": null,
    "armado": true,
    "cuatro_medias": true,
+   "fuente": "opción semanal real, Tastytrade 5 min",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -11663,6 +11667,7 @@
    "minimo": null,
    "armado": true,
    "cuatro_medias": true,
+   "fuente": "opción semanal real, Tastytrade 5 min",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -13320,6 +13325,7 @@
    "minimo": null,
    "armado": true,
    "cuatro_medias": false,
+   "fuente": "opción semanal real, Tastytrade 5 min",
    "activo": "SPX",
    "activos": [
     "SPX"

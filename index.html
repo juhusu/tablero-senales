@@ -319,7 +319,7 @@ let diaSel = 'Todos';      // filtro por dia de la semana (20/10, pedido: "has u
 function mediana(xs) { if (!xs.length) return null; const o = [...xs].sort((a, b) => a - b), m = Math.floor(o.length / 2);
   return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2; }
 function fmtMax(s) { if (s.maximo === null || s.maximo === undefined) return '<span class="n">—</span>';
-  const u = s.unidad === 'opción' ? '' : s.unidad === 'SPY' ? ' SPY' : ' GAP';
+  const u = s.unidad === 'opción' ? '' : s.unidad === 'SPY' ? ' SPY' : s.unidad === 'SPX' ? ' SPX' : ' GAP';
   return `<span class="${s.maximo >= 10 || (s.unidad !== 'opción' && s.maximo > 0) ? 'g' : s.maximo > 0 ? '' : 'p'}">${s.maximo > 0 ? '+' : ''}${s.maximo.toFixed(1)}%${u}</span>`; }
 function base(s) { return s.replace(' GANADOR', ''); }
 /* 31/10, pedido con captura: "que se llame SELL & SELL (PUT) y el (PUT) en rojo un poquito neon ... BUY & BUY (CALL) y el
@@ -400,6 +400,7 @@ function fuenteCorta(x) {
   if (f.includes('5 min')) return 'Tastytrade 5 min';
   if (f.includes('15 s')) return 'Schwab 15 s';
   if (f.includes('Tastytrade en vivo')) return 'Tastytrade + Schwab';
+  if (f.includes('solo índice')) return 'solo índice (SPX)';   /* 05/12: Primer SALTO sin precios de la opción */
   return x.unidad === 'opción' ? f : 'GAP del día siguiente';
 }
 /* LA VENTANA DE LAS SEÑALES (20/10, pedido con captura: "a esta ventana le puedes añadir un filtro por semana, por dias
