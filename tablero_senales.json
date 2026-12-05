@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-05 03:34",
+ "actualizado": "2026-12-05 08:33",
  "senales": [
+  {
+   "fecha": "2026-02-27",
+   "senal": "Primer SALTO",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "★ 4 MEDIAS · solo índice (sin opción guardada): el SPX llegó a +1,5%",
+   "maximo": null,
+   "unidad": "SPX",
+   "minimo": null,
+   "armado": true,
+   "cuatro_medias": true,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-02-23",
+   "dia_semana": 4
+  },
   {
    "fecha": "2026-07-06",
    "senal": "BUY BUY & SELL SELL CALL",
@@ -5012,6 +5030,24 @@
   },
   {
    "fecha": "2026-09-09",
+   "senal": "Primer SALTO",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7655 vence 2026-09-11 · vela de 9:30, compra 10:30 $34,06 → +100% · +$3.514",
+   "maximo": 129.0,
+   "unidad": "opción",
+   "minimo": null,
+   "armado": true,
+   "cuatro_medias": false,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-09-09",
    "senal": "Toque Magnífico",
    "lado": "PUT",
    "resultado": "G",
@@ -6475,6 +6511,24 @@
    "activo": "TSLA",
    "activos": [
     "TSLA"
+   ],
+   "semana": "2026-09-21",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-09-21",
+   "senal": "Primer SALTO",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "CALL 7720 vence 2026-09-25 · vela de 9:30, compra 10:30 $37,37 → +100% · +$3.755",
+   "maximo": 108.0,
+   "unidad": "opción",
+   "minimo": null,
+   "armado": true,
+   "cuatro_medias": false,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
    ],
    "semana": "2026-09-21",
    "dia_semana": 0
@@ -8247,6 +8301,24 @@
    "activo": "SPY",
    "activos": [
     "SPY",
+    "SPX"
+   ],
+   "semana": "2026-09-28",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-10-02",
+   "senal": "Primer SALTO",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "★ 4 MEDIAS · CALL 7725 vence 2026-10-09 · compra 9:30 $55,90 → +100% el 2026-10-06 · +$5.619",
+   "maximo": 124.0,
+   "unidad": "opción",
+   "minimo": null,
+   "armado": true,
+   "cuatro_medias": true,
+   "activo": "SPX",
+   "activos": [
     "SPX"
    ],
    "semana": "2026-09-28",
@@ -11582,6 +11654,24 @@
   },
   {
    "fecha": "2026-10-22",
+   "senal": "Primer SALTO",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "★ 4 MEDIAS · PUT 7695 vence 2026-10-30 · compra 9:30 $66,46 → +100% el 2026-10-30 · +$6.876",
+   "maximo": 150.0,
+   "unidad": "opción",
+   "minimo": null,
+   "armado": true,
+   "cuatro_medias": true,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-19",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-10-22",
    "senal": "Tridente 15 (💵💵💵) PUT",
    "lado": "PUT",
    "resultado": "G",
@@ -13215,6 +13305,24 @@
    "activo": "TSLA",
    "activos": [
     "TSLA"
+   ],
+   "semana": "2026-10-26",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-10-30",
+   "senal": "Primer SALTO",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7605 vence 2026-11-06 · vela de 9:30, compra 10:30 $68,74 → +100% · +$6.874",
+   "maximo": 240.0,
+   "unidad": "opción",
+   "minimo": null,
+   "armado": true,
+   "cuatro_medias": false,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
    ],
    "semana": "2026-10-26",
    "dia_semana": 4
