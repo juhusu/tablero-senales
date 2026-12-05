@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 20:05",
+ "actualizado": "2026-12-05 00:05",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -17136,8 +17136,11 @@
    "strike": 733.0,
    "entrada": 2.74,
    "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "max_sin_tp": 56.9,
+   "hora_max_sin_tp": "15:50",
    "entro": "09:30",
    "horas_calc": true,
+   "venta": "~09:30",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -17160,9 +17163,8 @@
    "entrada": 1.72,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "11:10:23",
-   "venta": "11:39",
-   "max_sin_tp": 21.5,
-   "hora_max_sin_tp": "11:44",
+   "max_sin_tp": 19.2,
+   "hora_max_sin_tp": "11:40",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17187,9 +17189,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:00:24",
    "activo": "SPX",
-   "venta": "10:15",
-   "max_sin_tp": 26.3,
-   "hora_max_sin_tp": "10:33",
+   "max_sin_tp": 27.7,
+   "hora_max_sin_tp": "10:30",
    "activos": [
     "SPX"
    ],
@@ -17212,9 +17213,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:15",
    "activo": "TSLA",
-   "venta": "09:32",
-   "max_sin_tp": 65.2,
-   "hora_max_sin_tp": "09:54",
    "activos": [
     "TSLA"
    ],
@@ -17236,8 +17234,8 @@
    "entrada": 3.0,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:19",
-   "max_sin_tp": 6.3,
-   "hora_max_sin_tp": "15:52",
+   "max_sin_tp": 8.3,
+   "hora_max_sin_tp": "15:50",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17260,8 +17258,11 @@
    "strike": 737.0,
    "entrada": 2.58,
    "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "max_sin_tp": 77.9,
+   "hora_max_sin_tp": "15:40",
    "entro": "09:30",
    "horas_calc": true,
+   "venta": "~09:30",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -17366,8 +17367,11 @@
    "strike": 737.0,
    "entrada": 2.58,
    "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "max_sin_tp": 77.9,
+   "hora_max_sin_tp": "15:40",
    "entro": "09:30",
    "horas_calc": true,
+   "venta": "~09:30",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -17390,9 +17394,8 @@
    "entrada": 1.99,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:20:22",
-   "venta": "10:25",
-   "max_sin_tp": 167.8,
-   "hora_max_sin_tp": "10:57",
+   "max_sin_tp": 180.4,
+   "hora_max_sin_tp": "15:40",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17416,9 +17419,8 @@
    "entrada": 1.31,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "11:30:21",
-   "venta": "11:31",
-   "max_sin_tp": 54.2,
-   "hora_max_sin_tp": "11:37",
+   "max_sin_tp": 61.1,
+   "hora_max_sin_tp": "11:35",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17443,7 +17445,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:05:23",
    "activo": "SPX",
-   "venta": "10:09",
    "max_sin_tp": 95.4,
    "hora_max_sin_tp": "10:15",
    "activos": [
@@ -17468,8 +17469,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:31:24",
    "activo": "TSLA",
-   "max_sin_tp": -4.3,
-   "hora_max_sin_tp": "09:32",
    "activos": [
     "TSLA"
    ],
@@ -17653,9 +17652,8 @@
    "entrada": 1.58,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:30:24",
-   "venta": "10:48",
-   "max_sin_tp": 84.2,
-   "hora_max_sin_tp": "11:11",
+   "max_sin_tp": 120.9,
+   "hora_max_sin_tp": "12:55",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17679,9 +17677,8 @@
    "entrada": 1.11,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "11:30:20",
-   "venta": "11:38",
-   "max_sin_tp": 10.8,
-   "hora_max_sin_tp": "11:38",
+   "max_sin_tp": 11.7,
+   "hora_max_sin_tp": "11:35",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -17706,9 +17703,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:47:19",
    "activo": "SPX",
-   "venta": "09:48",
-   "max_sin_tp": 42.5,
-   "hora_max_sin_tp": "09:56",
+   "max_sin_tp": 46.8,
+   "hora_max_sin_tp": "09:55",
    "activos": [
     "SPX"
    ],
@@ -17731,9 +17727,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:49:21",
    "activo": "TSLA",
-   "venta": "09:50",
-   "max_sin_tp": 226.8,
-   "hora_max_sin_tp": "15:07",
    "activos": [
     "TSLA"
    ],
@@ -18056,6 +18049,8 @@
    "strike": 736.0,
    "entrada": 3.04,
    "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "max_sin_tp": 1.0,
+   "hora_max_sin_tp": "",
    "entro": "09:30",
    "horas_calc": true,
    "venta": "no llegó",
@@ -18081,9 +18076,8 @@
    "entrada": 1.44,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:50:17",
-   "venta": "10:50",
    "max_sin_tp": 19.4,
-   "hora_max_sin_tp": "10:50",
+   "hora_max_sin_tp": "",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -18108,7 +18102,7 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:56:27",
    "activo": "SPX",
-   "max_sin_tp": 154.9,
+   "max_sin_tp": 153.1,
    "hora_max_sin_tp": "12:50",
    "activos": [
     "SPX"
@@ -18132,40 +18126,11 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:33:24",
    "activo": "TSLA",
-   "venta": "09:47",
-   "max_sin_tp": 75.0,
-   "hora_max_sin_tp": "11:49",
    "activos": [
     "TSLA"
    ],
    "semana": "2026-11-30",
    "dia_semana": 3
-  },
-  {
-   "fecha": "2026-12-04",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "PUT",
-   "resultado": null,
-   "detalle": "10:09 · SPXW PUT 7215 a 4.40 (10:09:15) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.55% · PUT tarde de 2da salida",
-   "maximo": null,
-   "unidad": "opción",
-   "minimo": -44.3,
-   "strike": 7215.0,
-   "entrada": 4.4,
-   "entro": "10:09:15",
-   "venta": "",
-   "minutos": null,
-   "en_curso": true,
-   "contra": -92.0,
-   "max_sin_tp": -2.3,
-   "hora_max_sin_tp": "10:09",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-11-30",
-   "dia_semana": 4
   },
   {
    "fecha": "2026-12-04",
@@ -18225,9 +18190,8 @@
    "entrada": 2.6,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:10:18",
-   "venta": "10:10",
-   "max_sin_tp": 36.9,
-   "hora_max_sin_tp": "10:17",
+   "max_sin_tp": 38.5,
+   "hora_max_sin_tp": "10:15",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -18252,9 +18216,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:42:17",
    "activo": "TSLA",
-   "venta": "09:44",
-   "max_sin_tp": 200.0,
-   "hora_max_sin_tp": "15:26",
    "activos": [
     "TSLA"
    ],
@@ -18425,75 +18386,20 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-04",
-  "dia_semana": 4,
-  "eventos": [
-   {
-    "hora": "08:30",
-    "texto": "Informe de empleo (nóminas no agrícolas) (noviembre)"
-   },
-   {
-    "hora": "10:00",
-    "texto": "Sentimiento Univ. de Michigan (preliminar)"
-   }
-  ],
-  "reportes": [
-   {
-    "hora": "08:30",
-    "datos": "Informe de empleo",
-    "mov": 0.295,
-    "direccion": "arriba",
-    "cifras": {
-     "Empleos nuevos (miles)": "-6",
-     "Desempleo": "4.0%"
-    }
-   },
-   {
-    "hora": "10:00",
-    "datos": "Michigan preliminar",
-    "mov": -0.0918,
-    "direccion": "abajo",
-    "cifras": {}
-   }
-  ],
-  "gap": {
-   "cuando": "9:28",
-   "lado": -1.0,
-   "mes_pct": -0.6271,
-   "ayer_pct": 0.0527,
-   "ganador": false,
-   "enviado": false
-  },
-  "avisos": [
-   {
-    "hora": "10:10",
-    "texto": "Heikin Ashi CALL"
-   }
-  ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 2.29,
-   "pos_rango": 0.232,
-   "roja": false
-  },
-  "rebote_dia": [
-   "de viernes para lunes",
-   6,
-   7
-  ],
+  "fecha": "2026-12-05",
+  "dia_semana": 5,
+  "eventos": [],
+  "reportes": [],
+  "gap": null,
+  "avisos": [],
+  "rebote": null,
+  "rebote_dia": null,
   "cobertura_hasta": "2026-12-09",
   "manana": {
    "fecha": "2026-12-07",
    "dia_semana": 0,
    "eventos": [],
-   "gap": {
-    "mes_pct": -0.0479,
-    "hoy_pct": -1.4758,
-    "lado": -1,
-    "cuando": "04/12 16:59",
-    "continuacion": false,
-    "ganador": true
-   }
+   "gap": null
   }
  }
 }
