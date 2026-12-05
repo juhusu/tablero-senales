@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04 17:35",
+ "actualizado": "2026-12-04 20:05",
  "senales": [
   {
    "fecha": "2026-07-06",
@@ -16287,32 +16287,6 @@
   },
   {
    "fecha": "2026-11-23",
-   "senal": "Rebote EMA 9 (5 min)",
-   "lado": "CALL",
-   "resultado": "P",
-   "detalle": "10:55 · vela de 5 min que cerró 11:00 · SPX CALL 7265 al ask 29.30 (11:00:25) · -35% a las 11:35:59 a 18.90",
-   "maximo": 5.8,
-   "unidad": "opción",
-   "minimo": -35.5,
-   "strike": 7265,
-   "entrada": 29.3,
-   "entro": "11:00:25",
-   "venta": "11:35:59",
-   "minutos": 36,
-   "contra": -35.2,
-   "max_sin_tp": 5.8,
-   "hora_max_sin_tp": "11:13",
-   "en_curso": false,
-   "fuente": "Schwab (cadena del SPX cada 15 s)",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-11-23",
-   "dia_semana": 0
-  },
-  {
-   "fecha": "2026-11-23",
    "senal": "Toque Magnífico",
    "lado": "PUT",
    "resultado": "G",
@@ -17096,32 +17070,6 @@
   },
   {
    "fecha": "2026-11-27",
-   "senal": "Rebote EMA 9 (5 min)",
-   "lado": "CALL",
-   "resultado": "G",
-   "detalle": "11:20 · vela de 5 min que cerró 11:25 · SPX CALL 7270 al ask 9.00 (11:25:15) · +35% (bid 12.70) a las 11:31:20",
-   "maximo": 41.1,
-   "unidad": "opción",
-   "minimo": -18.9,
-   "strike": 7270,
-   "entrada": 9.0,
-   "entro": "11:25:15",
-   "venta": "11:31:20",
-   "minutos": 6,
-   "contra": -18.9,
-   "max_sin_tp": 210.0,
-   "hora_max_sin_tp": "11:53",
-   "en_curso": false,
-   "fuente": "Schwab (cadena del SPX cada 15 s)",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-11-23",
-   "dia_semana": 4
-  },
-  {
-   "fecha": "2026-11-27",
    "senal": "Toque Magnífico",
    "lado": "PUT",
    "resultado": "G",
@@ -17269,32 +17217,6 @@
    "hora_max_sin_tp": "09:54",
    "activos": [
     "TSLA"
-   ],
-   "semana": "2026-11-30",
-   "dia_semana": 0
-  },
-  {
-   "fecha": "2026-11-30",
-   "senal": "Rebote EMA 9 (5 min)",
-   "lado": "CALL",
-   "resultado": "P",
-   "detalle": "10:45 · vela de 5 min que cerró 10:50 · SPX CALL 7335 al ask 16.80 (10:50:15) · -35% a las 11:01:34 a 10.80",
-   "maximo": 23.8,
-   "unidad": "opción",
-   "minimo": -35.7,
-   "strike": 7335,
-   "entrada": 16.8,
-   "entro": "10:50:15",
-   "venta": "11:01:34",
-   "minutos": 11,
-   "contra": -33.9,
-   "max_sin_tp": 126.2,
-   "hora_max_sin_tp": "15:52",
-   "en_curso": false,
-   "fuente": "Schwab (cadena del SPX cada 15 s)",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
    ],
    "semana": "2026-11-30",
    "dia_semana": 0
@@ -18215,32 +18137,6 @@
    "hora_max_sin_tp": "11:49",
    "activos": [
     "TSLA"
-   ],
-   "semana": "2026-11-30",
-   "dia_semana": 3
-  },
-  {
-   "fecha": "2026-12-03",
-   "senal": "Rebote EMA 9 (5 min)",
-   "lado": "CALL",
-   "resultado": "G",
-   "detalle": "11:20 · vela de 5 min que cerró 11:25 · SPX CALL 7405 al ask 11.60 (11:25:16) · +35% (bid 15.70) a las 12:02:19",
-   "maximo": 35.3,
-   "unidad": "opción",
-   "minimo": -20.7,
-   "strike": 7405,
-   "entrada": 11.6,
-   "entro": "11:25:16",
-   "venta": "12:02:19",
-   "minutos": 37,
-   "contra": -20.7,
-   "max_sin_tp": 72.4,
-   "hora_max_sin_tp": "12:50",
-   "en_curso": false,
-   "fuente": "Schwab (cadena del SPX cada 15 s)",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
    ],
    "semana": "2026-11-30",
    "dia_semana": 3
