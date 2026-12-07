@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 10:50",
+ "actualizado": "2026-12-07 12:14",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18696,7 +18696,7 @@
    "venta": "",
    "minutos": null,
    "en_curso": true,
-   "contra": -51.0,
+   "contra": -68.0,
    "max_sin_tp": 10.0,
    "hora_max_sin_tp": "09:32",
    "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
@@ -18725,6 +18725,30 @@
    "horas_calc": true,
    "activo": "SPX",
    "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-12-07",
+   "senal": "Heikin Ashi PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "10:50 · PUT 723 al ask 1.82",
+   "maximo": 16.5,
+   "unidad": "opción",
+   "minimo": -35.2,
+   "contra": -35.2,
+   "minutos": 12.2,
+   "strike": 723.0,
+   "entrada": 1.82,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "10:50:18",
+   "venta": "10:51",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
     "SPX"
    ],
    "semana": "2026-12-07",
@@ -18772,6 +18796,29 @@
    "venta": "10:29",
    "activos": [
     "TSLA"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-12-07",
+   "senal": "Toque Magnífico",
+   "lado": "PUT",
+   "resultado": "P",
+   "detalle": "09:31 · 6 grandes · PUT 723 al ask 2.55",
+   "maximo": -5.9,
+   "unidad": "opción",
+   "minimo": -58.0,
+   "contra": 0.0,
+   "minutos": 0.2,
+   "strike": 723.0,
+   "entrada": 2.55,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:32:25",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
    ],
    "semana": "2026-12-07",
    "dia_semana": 0
