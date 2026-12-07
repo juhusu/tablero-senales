@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06 00:03",
+ "actualizado": "2026-12-07 00:05",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -15985,7 +15985,7 @@
    "maximo": 37.0,
    "unidad": "opción",
    "minimo": null,
-   "contra": null,
+   "contra": 0.0,
    "minutos": 1.0,
    "strike": 7485.0,
    "venta": "09:32",
@@ -18683,18 +18683,29 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-06",
-  "dia_semana": 6,
+  "fecha": "2026-12-07",
+  "dia_semana": 0,
   "eventos": [],
   "reportes": [],
-  "gap": null,
+  "gap": {
+   "cuando": "00:05",
+   "lado": -1,
+   "mes_pct": -0.29454072196726244,
+   "ayer_pct": 0.0,
+   "ganador": false,
+   "enviado": false
+  },
   "avisos": [],
   "rebote": null,
-  "rebote_dia": null,
+  "rebote_dia": [
+   "de lunes para martes",
+   4,
+   9
+  ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-07",
-   "dia_semana": 0,
+   "fecha": "2026-12-08",
+   "dia_semana": 1,
    "eventos": [],
    "gap": null
   }
