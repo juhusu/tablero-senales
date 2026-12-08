@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 12:13",
+ "actualizado": "2026-12-08 16:25",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18710,9 +18710,9 @@
    "fecha": "2026-12-07",
    "senal": "GAP bajista (amigo)",
    "lado": "PUT",
-   "resultado": null,
-   "detalle": "16:00 · falta la apertura siguiente",
-   "maximo": null,
+   "resultado": "P",
+   "detalle": "16:00 · GAP siguiente +0.24%",
+   "maximo": -0.2,
    "unidad": "GAP",
    "minimo": null,
    "activo": "SPX",
@@ -18916,8 +18916,8 @@
    "usd_10": 890,
    "tp_fijo": 15,
    "contra": -28.1,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 408.8,
+   "hora_max_sin_tp": "15:08",
    "minutos": 6,
    "en_curso": false,
    "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
@@ -18971,8 +18971,8 @@
    "usd_10": 330,
    "tp_fijo": 15,
    "contra": -15.6,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 63.8,
+   "hora_max_sin_tp": "09:53",
    "minutos": 4,
    "fuente": "Schwab cadena XSP (bid)",
    "activo": "SPX",
@@ -18999,6 +18999,8 @@
    "entro": "09:59:27",
    "activo": "SPX",
    "venta": "10:01",
+   "max_sin_tp": 127.8,
+   "hora_max_sin_tp": "11:04",
    "activos": [
     "SPX"
    ],
@@ -19022,6 +19024,8 @@
    "entro": "09:44:23",
    "activo": "TSLA",
    "venta": "09:45",
+   "max_sin_tp": 39.0,
+   "hora_max_sin_tp": "15:27",
    "activos": [
     "TSLA"
    ],
@@ -19044,6 +19048,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:36:25",
    "venta": "09:36",
+   "max_sin_tp": 50.0,
+   "hora_max_sin_tp": "09:53",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19072,7 +19078,12 @@
     "texto": "Toque Magnífico CALL"
    }
   ],
-  "rebote": null,
+  "rebote": {
+   "senal": false,
+   "razon_vol": 1.91,
+   "pos_rango": 0.776,
+   "roja": true
+  },
   "rebote_dia": [
    "de martes para miércoles",
    6,
@@ -19088,7 +19099,14 @@
      "texto": "decision + conferencia"
     }
    ],
-   "gap": null
+   "gap": {
+    "mes_pct": -0.148,
+    "hoy_pct": 0.4735,
+    "lado": -1,
+    "cuando": "08/12 16:25",
+    "continuacion": false,
+    "ganador": true
+   }
   }
  }
 }
