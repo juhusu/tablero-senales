@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 17:34",
+ "actualizado": "2026-12-07 20:06",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18946,11 +18946,11 @@
    "dia_semana": 1,
    "eventos": [],
    "gap": {
-    "mes_pct": -0.0035,
+    "mes_pct": -0.1659,
     "hoy_pct": -1.021,
     "lado": -1,
-    "cuando": "07/12 16:59",
-    "continuacion": false,
+    "cuando": "07/12 20:06",
+    "continuacion": true,
     "ganador": true
    }
   }
