@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 10:52",
+ "actualizado": "2026-12-08 12:13",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18902,6 +18902,35 @@
   },
   {
    "fecha": "2026-12-08",
+   "senal": "BUY BUY & SELL SELL CALL",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "11:45 · SPX CALL 7235 a 5.70 · TP 6.60 · +15% a las 11:50 · +$890 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -28.1,
+   "strike": 7235.0,
+   "entrada": 5.7,
+   "entro": "11:45:15",
+   "venta": "11:50",
+   "usd_10": 890,
+   "tp_fijo": 15,
+   "contra": -28.1,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 6,
+   "en_curso": false,
+   "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
+   "activo": "QQQ",
+   "activos": [
+    "QQQ",
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-08",
    "senal": "Bollinger SPX Charlatan",
    "lado": "CALL",
    "resultado": "G",
@@ -18995,6 +19024,30 @@
    "venta": "09:45",
    "activos": [
     "TSLA"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-08",
+   "senal": "Toque Magnífico",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "09:35 · 6 grandes · CALL 725 al ask 1.88",
+   "maximo": 50.0,
+   "unidad": "opción",
+   "minimo": -40.4,
+   "contra": -1.1,
+   "minutos": 17.5,
+   "strike": 725.0,
+   "entrada": 1.88,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:36:25",
+   "venta": "09:36",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
    ],
    "semana": "2026-12-07",
    "dia_semana": 1
