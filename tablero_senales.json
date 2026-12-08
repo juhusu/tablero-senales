@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07 20:06",
+ "actualizado": "2026-12-08 00:04",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18683,32 +18683,6 @@
   },
   {
    "fecha": "2026-12-07",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "PUT",
-   "resultado": null,
-   "detalle": "09:31 · SPXW PUT 7150 a 5.00 (09:31:15) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.10%",
-   "maximo": null,
-   "unidad": "opción",
-   "minimo": -51.0,
-   "strike": 7150.0,
-   "entrada": 5.0,
-   "entro": "09:31:15",
-   "venta": "",
-   "minutos": null,
-   "en_curso": true,
-   "contra": -99.0,
-   "max_sin_tp": 10.0,
-   "hora_max_sin_tp": "09:32",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-12-07",
-   "dia_semana": 0
-  },
-  {
-   "fecha": "2026-12-07",
    "senal": "GAP bajista (amigo)",
    "lado": "PUT",
    "resultado": null,
@@ -18903,56 +18877,36 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-07",
-  "dia_semana": 0,
+  "fecha": "2026-12-08",
+  "dia_semana": 1,
   "eventos": [],
   "reportes": [],
   "gap": {
-   "cuando": "9:28",
-   "lado": -1.0,
-   "mes_pct": -0.4418,
-   "ayer_pct": 0.0,
-   "ganador": false,
+   "cuando": "00:04",
+   "lado": 1,
+   "mes_pct": 0.31806395851339264,
+   "ayer_pct": -1.0209535294843253,
+   "ganador": true,
    "enviado": false
   },
-  "avisos": [
-   {
-    "hora": "09:30",
-    "texto": "GAP continuación PUT"
-   },
-   {
-    "hora": "09:32",
-    "texto": "Toque Magnífico PUT"
-   },
-   {
-    "hora": "10:50",
-    "texto": "Heikin Ashi PUT"
-   }
-  ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 1.57,
-   "pos_rango": 0.317,
-   "roja": false
-  },
+  "avisos": [],
+  "rebote": null,
   "rebote_dia": [
-   "de lunes para martes",
-   4,
+   "de martes para miércoles",
+   6,
    9
   ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-08",
-   "dia_semana": 1,
-   "eventos": [],
-   "gap": {
-    "mes_pct": -0.1659,
-    "hoy_pct": -1.021,
-    "lado": -1,
-    "cuando": "07/12 20:06",
-    "continuacion": true,
-    "ganador": true
-   }
+   "fecha": "2026-12-09",
+   "dia_semana": 2,
+   "eventos": [
+    {
+     "hora": "14:00",
+     "texto": "decision + conferencia"
+    }
+   ],
+   "gap": null
   }
  }
 }
