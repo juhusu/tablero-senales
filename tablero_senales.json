@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 09:24",
+ "actualizado": "2026-12-08 09:43",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18899,6 +18899,59 @@
    ],
    "semana": "2026-12-07",
    "dia_semana": 0
+  },
+  {
+   "fecha": "2026-12-08",
+   "senal": "Bollinger SPX Charlatan",
+   "lado": "CALL",
+   "resultado": null,
+   "detalle": "09:33 · SPXW CALL 7290 a 4.60 (09:33:16) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.11%",
+   "maximo": null,
+   "unidad": "opción",
+   "minimo": -10.9,
+   "strike": 7290.0,
+   "entrada": 4.6,
+   "entro": "09:33:16",
+   "venta": "",
+   "minutos": null,
+   "en_curso": true,
+   "contra": -10.9,
+   "max_sin_tp": 23.9,
+   "hora_max_sin_tp": "09:36",
+   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-08",
+   "senal": "GAP Ruptura",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "09:30 · XSP CALL 724 a 2.18 · +15% a las 09:34 · +$330 con 10 contratos · abrió 7235.29, línea 7231.50",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -15.6,
+   "strike": 724.0,
+   "entrada": 2.18,
+   "entro": "09:30",
+   "venta": "09:34",
+   "usd_10": 330,
+   "tp_fijo": 15,
+   "contra": -15.6,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 4,
+   "fuente": "Schwab cadena XSP (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 1
   }
  ],
  "hoy": {
@@ -18907,14 +18960,19 @@
   "eventos": [],
   "reportes": [],
   "gap": {
-   "cuando": "09:24",
-   "lado": 1,
-   "mes_pct": 0.27657735522903515,
-   "ayer_pct": -1.0209535294843253,
+   "cuando": "9:28",
+   "lado": 1.0,
+   "mes_pct": 0.2766,
+   "ayer_pct": -1.021,
    "ganador": true,
    "enviado": false
   },
-  "avisos": [],
+  "avisos": [
+   {
+    "hora": "09:36",
+    "texto": "Toque Magnífico CALL"
+   }
+  ],
   "rebote": null,
   "rebote_dia": [
    "de martes para miércoles",
