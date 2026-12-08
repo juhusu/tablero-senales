@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 09:43",
+ "actualizado": "2026-12-08 09:53",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18904,20 +18904,20 @@
    "fecha": "2026-12-08",
    "senal": "Bollinger SPX Charlatan",
    "lado": "CALL",
-   "resultado": null,
-   "detalle": "09:33 · SPXW CALL 7290 a 4.60 (09:33:16) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.11%",
-   "maximo": null,
+   "resultado": "G",
+   "detalle": "09:33 · SPXW CALL 7290 a 4.60 (09:33:16) · +35% a las 09:50 (provisorio, con la cadena del motor) · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.11%",
+   "maximo": 35.0,
    "unidad": "opción",
    "minimo": -10.9,
    "strike": 7290.0,
    "entrada": 4.6,
    "entro": "09:33:16",
-   "venta": "",
-   "minutos": null,
-   "en_curso": true,
+   "venta": "09:50",
+   "minutos": 17,
+   "en_curso": false,
    "contra": -10.9,
-   "max_sin_tp": 23.9,
-   "hora_max_sin_tp": "09:36",
+   "max_sin_tp": 58.7,
+   "hora_max_sin_tp": "09:50",
    "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
    "activo": "SPX",
    "activos": [
@@ -18949,6 +18949,29 @@
    "activo": "SPX",
    "activos": [
     "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-08",
+   "senal": "Opening Eyes (motor) TSLA",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "09:44 · CALL 360 al ask 5.90",
+   "maximo": 11.9,
+   "unidad": "opción",
+   "minimo": -0.8,
+   "contra": -0.8,
+   "minutos": 0.7,
+   "strike": 360.0,
+   "entrada": 5.9,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:44:23",
+   "activo": "TSLA",
+   "venta": "09:45",
+   "activos": [
+    "TSLA"
    ],
    "semana": "2026-12-07",
    "dia_semana": 1
