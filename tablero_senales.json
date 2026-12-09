@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 09:47",
+ "actualizado": "2026-12-09 12:13",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19056,6 +19056,203 @@
    ],
    "semana": "2026-12-07",
    "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Bollinger SPX Charlatan",
+   "lado": "CALL",
+   "resultado": null,
+   "detalle": "09:56 · SPXW CALL 7360 a 4.20 (09:56:16) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.29%",
+   "maximo": null,
+   "unidad": "opción",
+   "minimo": -41.7,
+   "strike": 7360.0,
+   "entrada": 4.2,
+   "entro": "09:56:16",
+   "venta": "",
+   "minutos": null,
+   "en_curso": true,
+   "contra": -41.7,
+   "max_sin_tp": 7.1,
+   "hora_max_sin_tp": "10:09",
+   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Heikin Ashi CALL",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "10:30 · CALL 726 al ask 2.43",
+   "maximo": 32.5,
+   "unidad": "opción",
+   "minimo": -14.0,
+   "contra": -14.0,
+   "minutos": 21.1,
+   "strike": 726.0,
+   "entrada": 2.43,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "10:30:15",
+   "venta": "10:38",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Heikin Ashi PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "10:30 · PUT 726 al ask 2.90",
+   "maximo": 10.3,
+   "unidad": "opción",
+   "minimo": -33.4,
+   "contra": -2.8,
+   "minutos": 2.8,
+   "strike": 726.0,
+   "entrada": 2.9,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "10:30:15",
+   "venta": "10:33",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Opening Eyes (motor) SPX",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "09:39 · CALL 726 al ask 2.97",
+   "maximo": 42.8,
+   "unidad": "opción",
+   "minimo": -8.1,
+   "contra": -8.1,
+   "minutos": 15.7,
+   "strike": 726.0,
+   "entrada": 2.97,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:39:26",
+   "activo": "SPX",
+   "venta": "09:42",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Opening Eyes (motor) TSLA",
+   "lado": "CALL",
+   "resultado": "P",
+   "detalle": "10:11 · CALL 360 al ask 2.59",
+   "maximo": -5.0,
+   "unidad": "opción",
+   "minimo": -47.5,
+   "contra": 0.0,
+   "minutos": 0.2,
+   "strike": 360.0,
+   "entrada": 2.59,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "10:11:27",
+   "activo": "TSLA",
+   "activos": [
+    "TSLA"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Toque Magnífico",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "09:31 · 5 grandes · CALL 725 al ask 2.98",
+   "maximo": 65.4,
+   "unidad": "opción",
+   "minimo": -7.7,
+   "contra": -7.7,
+   "minutos": 22.7,
+   "strike": 725.0,
+   "entrada": 2.98,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:32:25",
+   "venta": "09:36",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Tridente 15 (💵💵💵) PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "10:30 · vela 10:15 · SPX PUT 7255 a 26.30 · TP 30.30 · +15% a las 11:56 · +$3.990 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -33.8,
+   "strike": 7255.0,
+   "entrada": 26.3,
+   "entro": "10:30",
+   "venta": "11:56",
+   "usd_10": 3990,
+   "tp_fijo": 15,
+   "contra": -33.8,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 86,
+   "fuente": "Schwab cadena (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
+   "senal": "Tridente 15 PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "10:30 · vela 10:15 · SPX PUT 7160 a 4.50 · TP 5.20 · +15% a las 11:59 · +$690 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -45.6,
+   "strike": 7160.0,
+   "entrada": 4.5,
+   "entro": "10:30",
+   "venta": "11:59",
+   "usd_10": 690,
+   "tp_fijo": 15,
+   "contra": -45.6,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 90,
+   "fuente": "Schwab cadena (bid)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
   }
  ],
  "hoy": {
@@ -19080,6 +19277,14 @@
    {
     "hora": "09:32",
     "texto": "Toque Magnífico CALL"
+   },
+   {
+    "hora": "10:30",
+    "texto": "Heikin Ashi CALL"
+   },
+   {
+    "hora": "10:30",
+    "texto": "Heikin Ashi PUT"
    }
   ],
   "rebote": null,
