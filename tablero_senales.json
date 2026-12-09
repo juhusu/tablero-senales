@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 20:04",
+ "actualizado": "2026-12-09 00:04",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18931,32 +18931,6 @@
   },
   {
    "fecha": "2026-12-08",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "CALL",
-   "resultado": "G",
-   "detalle": "09:33 · SPXW CALL 7290 a 4.60 (09:33:16) · +35% a las 09:50 (provisorio, con la cadena del motor) · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.11%",
-   "maximo": 35.0,
-   "unidad": "opción",
-   "minimo": -56.5,
-   "strike": 7290.0,
-   "entrada": 4.6,
-   "entro": "09:33:16",
-   "venta": "09:50",
-   "minutos": 17,
-   "en_curso": false,
-   "contra": -10.9,
-   "max_sin_tp": 60.9,
-   "hora_max_sin_tp": "09:52",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-12-07",
-   "dia_semana": 1
-  },
-  {
-   "fecha": "2026-12-08",
    "senal": "GAP Ruptura",
    "lado": "CALL",
    "resultado": "G",
@@ -19060,53 +19034,36 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-08",
-  "dia_semana": 1,
-  "eventos": [],
-  "reportes": [],
-  "gap": {
-   "cuando": "9:28",
-   "lado": 1.0,
-   "mes_pct": 0.2766,
-   "ayer_pct": -1.021,
-   "ganador": true,
-   "enviado": false
-  },
-  "avisos": [
+  "fecha": "2026-12-09",
+  "dia_semana": 2,
+  "eventos": [
    {
-    "hora": "09:36",
-    "texto": "Toque Magnífico CALL"
+    "hora": "14:00",
+    "texto": "decision + conferencia"
    }
   ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 1.91,
-   "pos_rango": 0.776,
-   "roja": true
+  "reportes": [],
+  "gap": {
+   "cuando": "00:04",
+   "lado": -1,
+   "mes_pct": -0.6401872375576545,
+   "ayer_pct": 0.47351369312989,
+   "ganador": false,
+   "enviado": false
   },
+  "avisos": [],
+  "rebote": null,
   "rebote_dia": [
-   "de martes para miércoles",
-   6,
-   9
+   "de miércoles para jueves",
+   13,
+   16
   ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-09",
-   "dia_semana": 2,
-   "eventos": [
-    {
-     "hora": "14:00",
-     "texto": "decision + conferencia"
-    }
-   ],
-   "gap": {
-    "mes_pct": -0.2822,
-    "hoy_pct": 0.4735,
-    "lado": -1,
-    "cuando": "08/12 20:04",
-    "continuacion": false,
-    "ganador": true
-   }
+   "fecha": "2026-12-10",
+   "dia_semana": 3,
+   "eventos": [],
+   "gap": null
   }
  }
 }
