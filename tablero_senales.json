@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 00:04",
+ "actualizado": "2026-12-09 03:35",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -18931,6 +18931,31 @@
   },
   {
    "fecha": "2026-12-08",
+   "senal": "Bollinger SPX Charlatan",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "09:32 · SPXW CALL 7290 a 4.20 (09:32, vela de 1 min) · vendió 09:36 a 5.70 = +35% sobre el promedio 4.20 · VWAP SPY a favor +0.04%",
+   "maximo": 35.7,
+   "unidad": "opción",
+   "minimo": -4.8,
+   "contra": -2.4,
+   "minutos": 4.0,
+   "strike": 7290.0,
+   "venta": "09:36",
+   "entro": "09:32:15",
+   "max_sin_tp": 81.0,
+   "hora_max_sin_tp": "09:50",
+   "entrada": 4.2,
+   "fuente": "Tastytrade (velas de 1 min de la opción SPX)",
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 1
+  },
+  {
+   "fecha": "2026-12-08",
    "senal": "GAP Ruptura",
    "lado": "CALL",
    "resultado": "G",
@@ -19044,9 +19069,9 @@
   ],
   "reportes": [],
   "gap": {
-   "cuando": "00:04",
+   "cuando": "03:35",
    "lado": -1,
-   "mes_pct": -0.6401872375576545,
+   "mes_pct": -0.5128381634198376,
    "ayer_pct": 0.47351369312989,
    "ganador": false,
    "enviado": false
