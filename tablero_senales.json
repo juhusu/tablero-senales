@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 12:13",
+ "actualizado": "2026-12-09 16:26",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19099,6 +19099,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:30:15",
    "venta": "10:38",
+   "max_sin_tp": 32.5,
+   "hora_max_sin_tp": "10:51",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19123,6 +19125,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:30:15",
    "venta": "10:33",
+   "max_sin_tp": 242.4,
+   "hora_max_sin_tp": "15:21",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19148,6 +19152,8 @@
    "entro": "09:39:26",
    "activo": "SPX",
    "venta": "09:42",
+   "max_sin_tp": 46.1,
+   "hora_max_sin_tp": "10:09",
    "activos": [
     "SPX"
    ],
@@ -19170,6 +19176,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:11:27",
    "activo": "TSLA",
+   "max_sin_tp": -5.0,
+   "hora_max_sin_tp": "10:11",
    "activos": [
     "TSLA"
    ],
@@ -19192,6 +19200,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:25",
    "venta": "09:36",
+   "max_sin_tp": 70.1,
+   "hora_max_sin_tp": "10:09",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19216,8 +19226,8 @@
    "usd_10": 3990,
    "tp_fijo": 15,
    "contra": -33.8,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 153.6,
+   "hora_max_sin_tp": "14:35",
    "minutos": 86,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -19243,8 +19253,8 @@
    "usd_10": 690,
    "tp_fijo": 15,
    "contra": -45.6,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 266.7,
+   "hora_max_sin_tp": "15:21",
    "minutos": 90,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -19264,7 +19274,15 @@
     "texto": "decision + conferencia"
    }
   ],
-  "reportes": [],
+  "reportes": [
+   {
+    "hora": "14:00",
+    "datos": "FOMC",
+    "mov": -0.3791,
+    "direccion": "abajo",
+    "cifras": {}
+   }
+  ],
   "gap": {
    "cuando": "9:28",
    "lado": -1.0,
@@ -19287,7 +19305,12 @@
     "texto": "Heikin Ashi PUT"
    }
   ],
-  "rebote": null,
+  "rebote": {
+   "senal": false,
+   "razon_vol": 2.32,
+   "pos_rango": 0.771,
+   "roja": false
+  },
   "rebote_dia": [
    "de miércoles para jueves",
    13,
@@ -19298,7 +19321,14 @@
    "fecha": "2026-12-10",
    "dia_semana": 3,
    "eventos": [],
-   "gap": null
+   "gap": {
+    "mes_pct": -0.031,
+    "hoy_pct": 0.0096,
+    "lado": -1,
+    "cuando": "09/12 16:26",
+    "continuacion": false,
+    "ganador": false
+   }
   }
  }
 }
