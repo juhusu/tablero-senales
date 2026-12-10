@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 09:26",
+ "actualizado": "2026-12-10 09:48",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19262,6 +19262,28 @@
    ],
    "semana": "2026-12-07",
    "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-10",
+   "senal": "Opening Eyes (motor) TSLA",
+   "lado": "CALL",
+   "resultado": "P",
+   "detalle": "09:32 · CALL 350 al ask 6.20",
+   "maximo": 8.1,
+   "unidad": "opción",
+   "minimo": -7.3,
+   "contra": -7.3,
+   "minutos": 0.7,
+   "strike": 350.0,
+   "entrada": 6.2,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:32:15",
+   "activo": "TSLA",
+   "activos": [
+    "TSLA"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 3
   }
  ],
  "hoy": {
@@ -19270,14 +19292,19 @@
   "eventos": [],
   "reportes": [],
   "gap": {
-   "cuando": "09:26",
-   "lado": -1,
-   "mes_pct": -0.9326175235735423,
-   "ayer_pct": 0.009646125013795803,
+   "cuando": "9:28",
+   "lado": -1.0,
+   "mes_pct": -0.8294,
+   "ayer_pct": 0.0096,
    "ganador": false,
    "enviado": false
   },
-  "avisos": [],
+  "avisos": [
+   {
+    "hora": "09:36",
+    "texto": "Toque Magnífico CALL"
+   }
+  ],
   "rebote": null,
   "rebote_dia": [
    "de jueves para viernes",
