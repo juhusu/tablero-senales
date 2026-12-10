@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 20:05",
+ "actualizado": "2026-12-10 00:04",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19059,32 +19059,6 @@
   },
   {
    "fecha": "2026-12-09",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "CALL",
-   "resultado": null,
-   "detalle": "09:56 · SPXW CALL 7360 a 4.20 (09:56:16) · pendiente: vende en +35% o a las 15:55 · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.29%",
-   "maximo": null,
-   "unidad": "opción",
-   "minimo": -41.7,
-   "strike": 7360.0,
-   "entrada": 4.2,
-   "entro": "09:56:16",
-   "venta": "",
-   "minutos": null,
-   "en_curso": true,
-   "contra": -41.7,
-   "max_sin_tp": 7.1,
-   "hora_max_sin_tp": "10:09",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-12-07",
-   "dia_semana": 2
-  },
-  {
-   "fecha": "2026-12-09",
    "senal": "Heikin Ashi CALL",
    "lado": "CALL",
    "resultado": "G",
@@ -19266,69 +19240,31 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-09",
-  "dia_semana": 2,
-  "eventos": [
-   {
-    "hora": "14:00",
-    "texto": "decision + conferencia"
-   }
-  ],
-  "reportes": [
-   {
-    "hora": "14:00",
-    "datos": "FOMC",
-    "mov": -0.3791,
-    "direccion": "abajo",
-    "cifras": {}
-   }
-  ],
+  "fecha": "2026-12-10",
+  "dia_semana": 3,
+  "eventos": [],
+  "reportes": [],
   "gap": {
-   "cuando": "9:28",
-   "lado": -1.0,
-   "mes_pct": -0.296,
-   "ayer_pct": 0.4735,
-   "ganador": true,
+   "cuando": "00:04",
+   "lado": -1,
+   "mes_pct": -0.6607474705760841,
+   "ayer_pct": 0.009646125013795803,
+   "ganador": false,
    "enviado": false
   },
-  "avisos": [
-   {
-    "hora": "09:32",
-    "texto": "Toque Magnífico CALL"
-   },
-   {
-    "hora": "10:30",
-    "texto": "Heikin Ashi CALL"
-   },
-   {
-    "hora": "10:30",
-    "texto": "Heikin Ashi PUT"
-   }
-  ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 2.32,
-   "pos_rango": 0.771,
-   "roja": false
-  },
+  "avisos": [],
+  "rebote": null,
   "rebote_dia": [
-   "de miércoles para jueves",
-   13,
-   16
+   "de jueves para viernes",
+   14,
+   15
   ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-10",
-   "dia_semana": 3,
+   "fecha": "2026-12-11",
+   "dia_semana": 4,
    "eventos": [],
-   "gap": {
-    "mes_pct": -0.1239,
-    "hoy_pct": 0.0096,
-    "lado": -1,
-    "cuando": "09/12 20:05",
-    "continuacion": false,
-    "ganador": false
-   }
+   "gap": null
   }
  }
 }
