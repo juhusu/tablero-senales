@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 12:16",
+ "actualizado": "2026-12-10 16:25",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19279,8 +19279,8 @@
    "minutos": 5,
    "en_curso": false,
    "contra": -22.2,
-   "max_sin_tp": 77.8,
-   "hora_max_sin_tp": "11:50",
+   "max_sin_tp": 311.1,
+   "hora_max_sin_tp": "13:40",
    "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
    "activo": "SPX",
    "activos": [
@@ -19305,6 +19305,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:20:15",
    "venta": "10:21",
+   "max_sin_tp": 10.6,
+   "hora_max_sin_tp": "10:21",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19330,6 +19332,8 @@
    "entro": "09:58:28",
    "activo": "SPX",
    "venta": "10:01",
+   "max_sin_tp": 353.0,
+   "hora_max_sin_tp": "12:36",
    "activos": [
     "SPX"
    ],
@@ -19353,6 +19357,8 @@
    "entro": "09:32:15",
    "activo": "TSLA",
    "venta": "09:36",
+   "max_sin_tp": 118.5,
+   "hora_max_sin_tp": "09:56",
    "activos": [
     "TSLA"
    ],
@@ -19375,6 +19381,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:36:27",
    "venta": "09:37",
+   "max_sin_tp": 56.2,
+   "hora_max_sin_tp": "09:41",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19399,8 +19407,8 @@
    "usd_10": 4290,
    "tp_fijo": 15,
    "contra": -5.3,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 140.5,
+   "hora_max_sin_tp": "11:02",
    "minutos": 3,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -19426,8 +19434,8 @@
    "usd_10": 690,
    "tp_fijo": 15,
    "contra": -7.0,
-   "max_sin_tp": null,
-   "hora_max_sin_tp": "",
+   "max_sin_tp": 688.4,
+   "hora_max_sin_tp": "13:40",
    "minutos": 1,
    "fuente": "Schwab cadena (bid)",
    "activo": "SPX",
@@ -19461,7 +19469,12 @@
     "texto": "Heikin Ashi CALL"
    }
   ],
-  "rebote": null,
+  "rebote": {
+   "senal": false,
+   "razon_vol": 1.8,
+   "pos_rango": 0.029,
+   "roja": true
+  },
   "rebote_dia": [
    "de jueves para viernes",
    14,
@@ -19472,7 +19485,14 @@
    "fecha": "2026-12-11",
    "dia_semana": 4,
    "eventos": [],
-   "gap": null
+   "gap": {
+    "mes_pct": -0.1879,
+    "hoy_pct": -2.917,
+    "lado": -1,
+    "cuando": "10/12 16:25",
+    "continuacion": true,
+    "ganador": true
+   }
   }
  }
 }
