@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 10:54",
+ "actualizado": "2026-12-10 12:16",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19279,8 +19279,8 @@
    "minutos": 5,
    "en_curso": false,
    "contra": -22.2,
-   "max_sin_tp": 55.6,
-   "hora_max_sin_tp": "10:31",
+   "max_sin_tp": 77.8,
+   "hora_max_sin_tp": "11:50",
    "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
    "activo": "SPX",
    "activos": [
@@ -19355,6 +19355,30 @@
    "venta": "09:36",
    "activos": [
     "TSLA"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-10",
+   "senal": "Toque Magnífico",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "09:35 · 6 grandes · CALL 723 al ask 3.13",
+   "maximo": 56.2,
+   "unidad": "opción",
+   "minimo": -61.7,
+   "contra": -6.7,
+   "minutos": 4.9,
+   "strike": 723.0,
+   "entrada": 3.13,
+   "fuente": "Schwab (fotos de la cadena cada 15 s)",
+   "entro": "09:36:27",
+   "venta": "09:37",
+   "activo": "SPY",
+   "activos": [
+    "SPY",
+    "SPX"
    ],
    "semana": "2026-12-07",
    "dia_semana": 3
