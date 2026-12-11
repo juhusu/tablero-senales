@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 09:26",
+ "actualizado": "2026-12-11 10:00",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19443,6 +19443,35 @@
    ],
    "semana": "2026-12-07",
    "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-11",
+   "senal": "BUY BUY & SELL SELL PUT",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "9:40 · SPX PUT 6935 a 5.00 · TP 5.80 · +15% a las 09:41 · +$790 con 10 contratos",
+   "maximo": 15.0,
+   "unidad": "opción",
+   "minimo": -34.0,
+   "strike": 6935.0,
+   "entrada": 5.0,
+   "entro": "09:40:15",
+   "venta": "09:41",
+   "usd_10": 790,
+   "tp_fijo": 15,
+   "contra": -12.0,
+   "max_sin_tp": null,
+   "hora_max_sin_tp": "",
+   "minutos": 1,
+   "en_curso": false,
+   "fuente": "en vivo: el detector (tools/senal_stochrsi_ut.py) y la cadena del $SPX del motor (bid)",
+   "activo": "QQQ",
+   "activos": [
+    "QQQ",
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 4
   }
  ],
  "hoy": {
@@ -19451,14 +19480,23 @@
   "eventos": [],
   "reportes": [],
   "gap": {
-   "cuando": "09:26",
-   "lado": -1,
-   "mes_pct": -0.017722954771015598,
-   "ayer_pct": -2.91698243196693,
+   "cuando": "9:28",
+   "lado": -1.0,
+   "mes_pct": -0.0177,
+   "ayer_pct": -2.917,
    "ganador": true,
    "enviado": false
   },
-  "avisos": [],
+  "avisos": [
+   {
+    "hora": "09:30",
+    "texto": "GAP continuación PUT"
+   },
+   {
+    "hora": "09:32",
+    "texto": "Toque Magnífico CALL"
+   }
+  ],
   "rebote": null,
   "rebote_dia": [
    "de viernes para lunes",
