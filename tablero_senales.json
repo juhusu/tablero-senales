@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 20:06",
+ "actualizado": "2026-12-11 00:05",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -19265,32 +19265,6 @@
   },
   {
    "fecha": "2026-12-10",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "PUT",
-   "resultado": "G",
-   "detalle": "10:26 · SPXW PUT 7060 a 4.50 (10:26:15) · +35% a las 10:30 (provisorio, con la cadena del motor) · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.80%",
-   "maximo": 35.0,
-   "unidad": "opción",
-   "minimo": -45.6,
-   "strike": 7060.0,
-   "entrada": 4.5,
-   "entro": "10:26:15",
-   "venta": "10:30",
-   "minutos": 5,
-   "en_curso": false,
-   "contra": -22.2,
-   "max_sin_tp": 311.1,
-   "hora_max_sin_tp": "13:40",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-12-07",
-   "dia_semana": 3
-  },
-  {
-   "fecha": "2026-12-10",
    "senal": "Heikin Ashi CALL",
    "lado": "CALL",
    "resultado": "G",
@@ -19447,52 +19421,31 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-10",
-  "dia_semana": 3,
+  "fecha": "2026-12-11",
+  "dia_semana": 4,
   "eventos": [],
   "reportes": [],
   "gap": {
-   "cuando": "9:28",
-   "lado": -1.0,
-   "mes_pct": -0.8294,
-   "ayer_pct": 0.0096,
-   "ganador": false,
+   "cuando": "00:05",
+   "lado": -1,
+   "mes_pct": -0.30483482206153933,
+   "ayer_pct": -2.91698243196693,
+   "ganador": true,
    "enviado": false
   },
-  "avisos": [
-   {
-    "hora": "09:36",
-    "texto": "Toque Magnífico CALL"
-   },
-   {
-    "hora": "10:20",
-    "texto": "Heikin Ashi CALL"
-   }
-  ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 1.8,
-   "pos_rango": 0.029,
-   "roja": true
-  },
+  "avisos": [],
+  "rebote": null,
   "rebote_dia": [
-   "de jueves para viernes",
-   14,
-   15
+   "de viernes para lunes",
+   6,
+   7
   ],
   "cobertura_hasta": "2026-12-09",
   "manana": {
-   "fecha": "2026-12-11",
-   "dia_semana": 4,
+   "fecha": "2026-12-14",
+   "dia_semana": 0,
    "eventos": [],
-   "gap": {
-    "mes_pct": -0.1772,
-    "hoy_pct": -2.917,
-    "lado": -1,
-    "cuando": "10/12 20:06",
-    "continuacion": true,
-    "ganador": true
-   }
+   "gap": null
   }
  }
 }
