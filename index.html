@@ -193,6 +193,7 @@ table.diaxdia { font:13px -apple-system,system-ui,sans-serif; }
 .cal_ley { margin-top:10px; font-size:12.5px; color:var(--tenue); } .circ[data-grupo]:hover { border-color:#60A5FA; }
 .det { max-width:1250px !important; }
 .det_cab { align-items:flex-start !important; }
+.descr { font-size:12.5px; font-weight:400; color:#8B949E; margin-top:6px; max-width:900px; line-height:1.4; }
 .resumen { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; font-weight:400; color:#C9D1D9; margin-top:6px; }
 #det_tabla { font:13px -apple-system,system-ui,sans-serif; }
 #det_tabla th { white-space:normal; font-size:12px; color:#C9D1D9; }
@@ -591,8 +592,14 @@ function pintarResumen(xs) {
     + `<div class="resumen"><span><b>${tot ? Math.round(100 * c.g / tot) + '%' : '—'}</b> aciertos (${c.g} de ${tot}${c.n ? ', ' + c.n + ' por ver' : ''})</span>`
     + (mMax === null ? '' : `<span>máximo típico <b class="g">${mMax > 0 ? '+' : ''}${mMax.toFixed(1)}%</b></span>`)
     + (mCon === null ? '' : `<span>en contra antes del máximo, típico <b class="p">${mCon.toFixed(1)}%</b></span>`)
-    + (mMin === null ? '' : `<span>llega al máximo en <b>${hms(mMin)}</b> (típico)</span>`) + '</div>';
+    + (mMin === null ? '' : `<span>llega al máximo en <b>${hms(mMin)}</b> (típico)</span>`) + '</div>'
+    + (DESCRIPCION[MODAL.grupo] ? `<div class="descr">${DESCRIPCION[MODAL.grupo]}</div>` : '');
 }
+/* 12/12 (pedido: "una descripción corta de qué trata la regla" al abrir la ventana) */
+const DESCRIPCION = {
+  'Cruce simple + volumen': 'SPY en 15 min con premarket: la banda de Bollinger llega a lo más angosto del día, la EMA 9 cruza la SMA 20 del lado del VWAP, la banda empieza a abrirse y esa vela tiene volumen igual o mayor que lo normal a esa hora. Compra la opción del SPX de unos $4,40 al cerrar la vela; vende en +35%; sin stop. En papel.',
+  'BB 1m Apertura': 'Con la banda de Bollinger de 1 hora del SPX muy angosta, la primera vela de 1 min que cierra fuera de su banda de 1 min. Compra la opción del SPX de unos $4,40 al minuto siguiente, para el lado de la ruptura; vende en +35%; sin stop. En papel.'
+};
 function mostrarLista(lista) {
   const xs = [...lista].sort((a, b) => a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : 0);
   const pc = (v) => v === null || v === undefined ? '<span class="n">—</span>'
