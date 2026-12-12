@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 20:06",
+ "actualizado": "2026-12-12 00:11",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -16455,32 +16455,6 @@
   },
   {
    "fecha": "2026-11-23",
-   "senal": "Rebote EMA 9 (5 min)",
-   "lado": "CALL",
-   "resultado": "P",
-   "detalle": "10:55 · vela de 5 min que cerró 11:00 · SPX CALL 7265 al ask 29.30 (11:00:25) · -35% a las 11:35:59 a 18.90",
-   "maximo": 5.8,
-   "unidad": "opción",
-   "minimo": -35.5,
-   "strike": 7265,
-   "entrada": 29.3,
-   "entro": "11:00:25",
-   "venta": "11:35:59",
-   "minutos": 36,
-   "contra": -35.2,
-   "max_sin_tp": 5.8,
-   "hora_max_sin_tp": "11:13",
-   "en_curso": false,
-   "fuente": "Schwab (cadena del SPX cada 15 s)",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-11-23",
-   "dia_semana": 0
-  },
-  {
-   "fecha": "2026-11-23",
    "senal": "Toque Magnífico",
    "lado": "PUT",
    "resultado": "G",
@@ -18736,8 +18710,11 @@
    "strike": 726.0,
    "entrada": 2.53,
    "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "max_sin_tp": 126.5,
+   "hora_max_sin_tp": "12:55",
    "entro": "09:30",
    "horas_calc": true,
+   "venta": "~09:30",
    "activo": "SPX",
    "activos": [
     "SPX"
@@ -18760,9 +18737,8 @@
    "entrada": 1.82,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:50:18",
-   "venta": "10:51",
-   "max_sin_tp": 70.3,
-   "hora_max_sin_tp": "12:57",
+   "max_sin_tp": 73.6,
+   "hora_max_sin_tp": "12:50",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -18787,9 +18763,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:07:16",
    "activo": "SPX",
-   "venta": "10:11",
-   "max_sin_tp": 11.3,
-   "hora_max_sin_tp": "10:11",
+   "max_sin_tp": 16.9,
+   "hora_max_sin_tp": "10:10",
    "activos": [
     "SPX"
    ],
@@ -18812,9 +18787,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:06:16",
    "activo": "TSLA",
-   "venta": "10:29",
-   "max_sin_tp": 62.0,
-   "hora_max_sin_tp": "15:17",
    "activos": [
     "TSLA"
    ],
@@ -18836,8 +18808,8 @@
    "entrada": 2.55,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:25",
-   "max_sin_tp": 21.6,
-   "hora_max_sin_tp": "12:57",
+   "max_sin_tp": 23.9,
+   "hora_max_sin_tp": "12:50",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -18997,9 +18969,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:59:27",
    "activo": "SPX",
-   "venta": "10:01",
-   "max_sin_tp": 127.8,
-   "hora_max_sin_tp": "11:04",
+   "max_sin_tp": 129.0,
+   "hora_max_sin_tp": "11:05",
    "activos": [
     "SPX"
    ],
@@ -19022,9 +18993,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:44:23",
    "activo": "TSLA",
-   "venta": "09:45",
-   "max_sin_tp": 39.0,
-   "hora_max_sin_tp": "15:27",
    "activos": [
     "TSLA"
    ],
@@ -19046,9 +19014,8 @@
    "entrada": 1.88,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:36:25",
-   "venta": "09:36",
-   "max_sin_tp": 50.0,
-   "hora_max_sin_tp": "09:53",
+   "max_sin_tp": 52.7,
+   "hora_max_sin_tp": "09:50",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19097,9 +19064,8 @@
    "entrada": 2.43,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:30:15",
-   "venta": "10:38",
    "max_sin_tp": 32.5,
-   "hora_max_sin_tp": "10:51",
+   "hora_max_sin_tp": "10:50",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19123,9 +19089,8 @@
    "entrada": 2.9,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:30:15",
-   "venta": "10:33",
-   "max_sin_tp": 242.4,
-   "hora_max_sin_tp": "15:21",
+   "max_sin_tp": 250.0,
+   "hora_max_sin_tp": "15:20",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19150,9 +19115,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:39:26",
    "activo": "SPX",
-   "venta": "09:42",
-   "max_sin_tp": 46.1,
-   "hora_max_sin_tp": "10:09",
+   "max_sin_tp": 50.8,
+   "hora_max_sin_tp": "10:00",
    "activos": [
     "SPX"
    ],
@@ -19175,8 +19139,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:11:27",
    "activo": "TSLA",
-   "max_sin_tp": -5.0,
-   "hora_max_sin_tp": "10:11",
    "activos": [
     "TSLA"
    ],
@@ -19198,9 +19160,8 @@
    "entrada": 2.98,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:25",
-   "venta": "09:36",
-   "max_sin_tp": 70.1,
-   "hora_max_sin_tp": "10:09",
+   "max_sin_tp": 74.2,
+   "hora_max_sin_tp": "10:10",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19303,9 +19264,8 @@
    "entrada": 2.93,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "10:20:15",
-   "venta": "10:21",
    "max_sin_tp": 10.6,
-   "hora_max_sin_tp": "10:21",
+   "hora_max_sin_tp": "",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19330,9 +19290,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:58:28",
    "activo": "SPX",
-   "venta": "10:01",
-   "max_sin_tp": 353.0,
-   "hora_max_sin_tp": "12:36",
+   "max_sin_tp": 527.6,
+   "hora_max_sin_tp": "15:50",
    "activos": [
     "SPX"
    ],
@@ -19355,9 +19314,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:15",
    "activo": "TSLA",
-   "venta": "09:36",
-   "max_sin_tp": 118.5,
-   "hora_max_sin_tp": "09:56",
    "activos": [
     "TSLA"
    ],
@@ -19379,9 +19335,8 @@
    "entrada": 3.13,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:36:27",
-   "venta": "09:37",
-   "max_sin_tp": 56.2,
-   "hora_max_sin_tp": "09:41",
+   "max_sin_tp": 62.6,
+   "hora_max_sin_tp": "09:40",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19533,32 +19488,6 @@
   },
   {
    "fecha": "2026-12-11",
-   "senal": "Bollinger SPX Charlatan",
-   "lado": "CALL",
-   "resultado": "G",
-   "detalle": "11:20 · SPXW CALL 7145 a 4.70 (11:20:15) · +35% a las 11:23 (provisorio, con la cadena del motor) · se mide de madrugada con Tastytrade · VWAP SPY a favor +0.51%",
-   "maximo": 35.0,
-   "unidad": "opción",
-   "minimo": -23.4,
-   "strike": 7145.0,
-   "entrada": 4.7,
-   "entro": "11:20:15",
-   "venta": "11:23",
-   "minutos": 3,
-   "en_curso": false,
-   "contra": -4.3,
-   "max_sin_tp": 151.1,
-   "hora_max_sin_tp": "11:33",
-   "fuente": "en vivo: la señal del detector (tools/senal_bollinger_spx.py) y la cadena del $SPX del motor (bid); provisorio",
-   "activo": "SPX",
-   "activos": [
-    "SPX"
-   ],
-   "semana": "2026-12-07",
-   "dia_semana": 4
-  },
-  {
-   "fecha": "2026-12-11",
    "senal": "GAP continuación GANADOR",
    "lado": "PUT",
    "resultado": "P",
@@ -19571,6 +19500,8 @@
    "strike": 704.0,
    "entrada": 3.5,
    "fuente": "Tastytrade en vivo (entrada) · Schwab (después)",
+   "max_sin_tp": 4.0,
+   "hora_max_sin_tp": "10:00",
    "entro": "09:30",
    "horas_calc": true,
    "venta": "no llegó",
@@ -19596,9 +19527,8 @@
    "entrada": 1.98,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "11:50:16",
-   "venta": "11:51",
-   "max_sin_tp": 76.3,
-   "hora_max_sin_tp": "15:28",
+   "max_sin_tp": 79.8,
+   "hora_max_sin_tp": "15:25",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19623,8 +19553,8 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:55:16",
    "activo": "SPX",
-   "max_sin_tp": 146.3,
-   "hora_max_sin_tp": "11:33",
+   "max_sin_tp": 148.9,
+   "hora_max_sin_tp": "11:30",
    "activos": [
     "SPX"
    ],
@@ -19647,9 +19577,6 @@
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:44:16",
    "activo": "TSLA",
-   "venta": "09:46",
-   "max_sin_tp": 32.3,
-   "hora_max_sin_tp": "10:21",
    "activos": [
     "TSLA"
    ],
@@ -19671,9 +19598,8 @@
    "entrada": 3.26,
    "fuente": "Schwab (fotos de la cadena cada 15 s)",
    "entro": "09:32:20",
-   "venta": "09:33",
-   "max_sin_tp": 133.4,
-   "hora_max_sin_tp": "11:33",
+   "max_sin_tp": 135.9,
+   "hora_max_sin_tp": "11:30",
    "activo": "SPY",
    "activos": [
     "SPY",
@@ -19738,56 +19664,20 @@
   }
  ],
  "hoy": {
-  "fecha": "2026-12-11",
-  "dia_semana": 4,
+  "fecha": "2026-12-12",
+  "dia_semana": 5,
   "eventos": [],
   "reportes": [],
-  "gap": {
-   "cuando": "9:28",
-   "lado": -1.0,
-   "mes_pct": -0.0177,
-   "ayer_pct": -2.917,
-   "ganador": true,
-   "enviado": false
-  },
-  "avisos": [
-   {
-    "hora": "09:30",
-    "texto": "GAP continuación PUT"
-   },
-   {
-    "hora": "09:32",
-    "texto": "Toque Magnífico CALL"
-   },
-   {
-    "hora": "11:50",
-    "texto": "Heikin Ashi PUT"
-   }
-  ],
-  "rebote": {
-   "senal": false,
-   "razon_vol": 1.49,
-   "pos_rango": 0.371,
-   "roja": true
-  },
-  "rebote_dia": [
-   "de viernes para lunes",
-   6,
-   7
-  ],
+  "gap": null,
+  "avisos": [],
+  "rebote": null,
+  "rebote_dia": null,
   "cobertura_hasta": "2026-12-09",
   "manana": {
    "fecha": "2026-12-14",
    "dia_semana": 0,
    "eventos": [],
-   "gap": {
-    "mes_pct": 0.1945,
-    "hoy_pct": 0.2768,
-    "lado": 1,
-    "cuando": "11/12 16:59",
-    "continuacion": true,
-    "ganador": true
-   }
+   "gap": null
   }
  }
 }
