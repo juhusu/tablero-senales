@@ -193,7 +193,9 @@ table.diaxdia { font:13px -apple-system,system-ui,sans-serif; }
 .cal_ley { margin-top:10px; font-size:12.5px; color:var(--tenue); } .circ[data-grupo]:hover { border-color:#60A5FA; }
 .det { max-width:1250px !important; }
 .det_cab { align-items:flex-start !important; }
-.descr { font-size:12.5px; font-weight:400; color:#8B949E; margin-top:6px; max-width:900px; line-height:1.4; }
+.descr { flex:0 1 640px; margin:0 18px 0 24px; font-size:12.5px; font-weight:400; color:#8B949E; line-height:1.4; }
+.descr:empty { display:none; }
+@media (max-width:700px) { .descr { display:none; } }
 .resumen { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; font-weight:400; color:#C9D1D9; margin-top:6px; }
 #det_tabla { font:13px -apple-system,system-ui,sans-serif; }
 #det_tabla th { white-space:normal; font-size:12px; color:#C9D1D9; }
@@ -315,7 +317,7 @@ async function entrar(e){if(e)e.preventDefault();if(!await probar_p(document.get
 </div>
 <div id="p_semanas"><div class="wrap"><table id="semanas" class="grilla"></table></div></div>
 <div id="p_dias" hidden><div class="wrap"><table id="dias" class="grilla"></table></div></div>
-<div id="detalle_caja" hidden><div class="det"><div class="det_cab"><b id="det_titulo"></b><button id="det_cerrar">✕</button></div>
+<div id="detalle_caja" hidden><div class="det"><div class="det_cab"><b id="det_titulo"></b><div id="det_descr" class="descr"></div><button id="det_cerrar">✕</button></div>
 <div id="det_ctrl"></div>
 <div id="det_lista"><div class="wrap" style="margin:0"><table id="det_tabla"></table></div></div>
 <div id="det_cal" hidden></div></div><div class="det_rz" data-b="l"></div><div class="det_rz" data-b="r"></div><div class="det_rz" data-b="t"></div><div class="det_rz" data-b="b"></div><div class="det_rz" data-b="tl"></div><div class="det_rz" data-b="tr"></div><div class="det_rz" data-b="bl"></div><div class="det_rz" data-b="br"></div></div>
@@ -593,7 +595,9 @@ function pintarResumen(xs) {
     + (mMax === null ? '' : `<span>máximo típico <b class="g">${mMax > 0 ? '+' : ''}${mMax.toFixed(1)}%</b></span>`)
     + (mCon === null ? '' : `<span>en contra antes del máximo, típico <b class="p">${mCon.toFixed(1)}%</b></span>`)
     + (mMin === null ? '' : `<span>llega al máximo en <b>${hms(mMin)}</b> (típico)</span>`) + '</div>'
-    + (DESCRIPCION[MODAL.grupo] ? `<div class="descr">${DESCRIPCION[MODAL.grupo]}</div>` : '');
+;
+  /* 12/12: la descripción va arriba a la derecha (pedido con captura: "en el rectángulo verde"), no debajo del título */
+  document.getElementById('det_descr').textContent = DESCRIPCION[MODAL.grupo] || '';
 }
 /* 12/12 (pedido: "una descripción corta de qué trata la regla" al abrir la ventana) */
 const DESCRIPCION = {
