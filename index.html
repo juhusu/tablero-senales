@@ -195,7 +195,7 @@ table.diaxdia { font:13px -apple-system,system-ui,sans-serif; }
 .det_cab { align-items:flex-start !important; }
 .descr { flex:0 1 640px; margin:0 18px 0 24px; font-size:12.5px; font-weight:400; color:#8B949E; line-height:1.4; }
 .descr:empty { display:none; }
-@media (max-width:700px) { .descr { display:none; } }
+@media (max-width:700px) { .det_cab { flex-wrap:wrap; } .descr { order:3; flex-basis:100%; margin:6px 0 0; } }
 .resumen { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; font-weight:400; color:#C9D1D9; margin-top:6px; }
 #det_tabla { font:13px -apple-system,system-ui,sans-serif; }
 #det_tabla th { white-space:normal; font-size:12px; color:#C9D1D9; }
