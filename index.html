@@ -274,12 +274,19 @@ label { color:var(--tenue); font-size:13px; }
 <input id="clave_p" type="password" autofocus style="font-size:18px;padding:8px;border-radius:6px;border:0">
 <div id="mal_p" style="color:#f66;margin-top:8px;height:18px"></div></form></div>
 <script>
-const HASH_P="181ddf58e2c7f917b932c0e8c88343ea0ef639aa8aaeb2e3739d678b24657ad8";
-async function h_p(t){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
-async function entrar(e){if(e)e.preventDefault();const v=document.getElementById('clave_p').value.trim();
- if(await h_p(v)===HASH_P){localStorage.setItem('clave_tablero',v);document.getElementById('puerta').remove();}
- else document.getElementById('mal_p').textContent='No es correcta';return false}
-(async()=>{const g=localStorage.getItem('clave_tablero');if(g&&await h_p(g)===HASH_P)document.getElementById('puerta').remove();})();
+const fetch_orig=window.fetch.bind(window); let abrir_p; const datos_p=new Promise(r=>abrir_p=r);
+const b64_p=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+async function descifrar_p(clave){
+ const c=await (await fetch_orig('tablero_senales.json?t='+Date.now())).json();
+ const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(clave),'PBKDF2',false,['deriveKey']);
+ const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64_p(c.sal),iterations:c.vueltas,hash:'SHA-256'},base,{name:'AES-CBC',length:256},false,['decrypt']);
+ const t=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-CBC',iv:b64_p(c.iv)},k,b64_p(c.datos)));
+ JSON.parse(t); return t}
+async function probar_p(clave){try{const t=await descifrar_p(clave);localStorage.setItem('clave_tablero',clave);abrir_p(clave);document.getElementById('puerta')?.remove();return true}catch(e){return false}}
+window.fetch=async(u,o)=>{if(String(u).startsWith('tablero_senales.json')){const clave=await datos_p;
+ return new Response(await descifrar_p(clave),{headers:{'Content-Type':'application/json'}})}return fetch_orig(u,o)};
+async function entrar(e){if(e)e.preventDefault();if(!await probar_p(document.getElementById('clave_p').value.trim()))document.getElementById('mal_p').textContent='No es correcta';return false}
+(async()=>{const g=localStorage.getItem('clave_tablero');if(g)await probar_p(g);})();
 </script>
 <header>
   <h1>Tablero de señales</h1>
