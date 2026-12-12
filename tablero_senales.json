@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12 00:11",
+ "actualizado": "2026-12-12 08:09",
  "senales": [
   {
    "fecha": "2026-02-27",
@@ -5967,6 +5967,26 @@
   },
   {
    "fecha": "2026-09-16",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7530 a $4.15 · compra 13:41 · +35% en 55 min · precio operado",
+   "maximo": 61.4,
+   "unidad": "opción",
+   "minimo": -61.4,
+   "armado": true,
+   "hora": "13:41",
+   "entro": "13:41",
+   "minutos": 55,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-14",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-09-16",
    "senal": "Bollinger SPX Charlatan",
    "lado": "CALL",
    "resultado": "G",
@@ -6954,6 +6974,26 @@
   },
   {
    "fecha": "2026-09-24",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "P",
+   "detalle": "PUT 7635 a $4.30 · compra 09:31 · no llegó (máximo +0%) · precio operado",
+   "maximo": 0,
+   "unidad": "opción",
+   "minimo": -99.3,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": null,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-21",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-09-24",
    "senal": "Bollinger SPX Charlatan",
    "lado": "PUT",
    "resultado": "P",
@@ -7204,6 +7244,26 @@
    ],
    "semana": "2026-09-21",
    "dia_semana": 3
+  },
+  {
+   "fecha": "2026-09-25",
+   "senal": "BB 1m Apertura",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "CALL 7740 a $4.70 · compra 11:32 · +35% en 28 min · precio operado",
+   "maximo": 80.9,
+   "unidad": "opción",
+   "minimo": -71.9,
+   "armado": true,
+   "hora": "11:32",
+   "entro": "11:32",
+   "minutos": 28,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-21",
+   "dia_semana": 4
   },
   {
    "fecha": "2026-09-25",
@@ -7490,6 +7550,26 @@
   },
   {
    "fecha": "2026-09-28",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7675 a $4.80 · compra 09:31 · +35% en 72 min · precio operado",
+   "maximo": 66.7,
+   "unidad": "opción",
+   "minimo": -51.0,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": 72,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-28",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-09-28",
    "senal": "BUY BUY & SELL SELL CALL",
    "lado": "CALL",
    "resultado": "G",
@@ -7664,6 +7744,26 @@
   },
   {
    "fecha": "2026-09-29",
+   "senal": "BB 1m Apertura",
+   "lado": "CALL",
+   "resultado": "P",
+   "detalle": "CALL 7720 a $4.30 · compra 09:31 · no llegó (máximo +0%) · precio operado",
+   "maximo": 0,
+   "unidad": "opción",
+   "minimo": -99.5,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": null,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-28",
+   "dia_semana": 1
+  },
+  {
+   "fecha": "2026-09-29",
    "senal": "Bollinger SPX Charlatan",
    "lado": "PUT",
    "resultado": "G",
@@ -7790,6 +7890,26 @@
    ],
    "semana": "2026-09-28",
    "dia_semana": 1
+  },
+  {
+   "fecha": "2026-09-30",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7695 a $4.10 · compra 13:14 · +35% en 1 min · precio operado",
+   "maximo": 45.1,
+   "unidad": "opción",
+   "minimo": 0,
+   "armado": true,
+   "hora": "13:14",
+   "entro": "13:14",
+   "minutos": 1,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-28",
+   "dia_semana": 2
   },
   {
    "fecha": "2026-09-30",
@@ -7975,6 +8095,26 @@
    ],
    "semana": "2026-09-28",
    "dia_semana": 2
+  },
+  {
+   "fecha": "2026-10-01",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7605 a $4.40 · compra 09:50 · +35% en 10 min · precio operado",
+   "maximo": 52.3,
+   "unidad": "opción",
+   "minimo": -44.3,
+   "armado": true,
+   "hora": "09:50",
+   "entro": "09:50",
+   "minutos": 10,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-28",
+   "dia_semana": 3
   },
   {
    "fecha": "2026-10-01",
@@ -8225,6 +8365,26 @@
    ],
    "semana": "2026-09-28",
    "dia_semana": 3
+  },
+  {
+   "fecha": "2026-10-02",
+   "senal": "BB 1m Apertura",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "CALL 7760 a $4.30 · compra 09:31 · +35% en 4 min · precio operado",
+   "maximo": 39.5,
+   "unidad": "opción",
+   "minimo": -17.0,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": 4,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-09-28",
+   "dia_semana": 4
   },
   {
    "fecha": "2026-10-02",
@@ -9035,6 +9195,26 @@
   },
   {
    "fecha": "2026-10-08",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7770 a $4.00 · compra 10:44 · +35% en 8 min · precio operado",
+   "maximo": 40.0,
+   "unidad": "opción",
+   "minimo": -5.0,
+   "armado": true,
+   "hora": "10:44",
+   "entro": "10:44",
+   "minutos": 8,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-05",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-10-08",
    "senal": "Bollinger SPX Charlatan",
    "lado": "PUT",
    "resultado": "G",
@@ -9427,6 +9607,26 @@
   },
   {
    "fecha": "2026-10-09",
+   "senal": "BB 1m Apertura",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "CALL 7810 a $5.40 · compra 12:47 · +35% en 123 min · precio operado",
+   "maximo": 94.4,
+   "unidad": "opción",
+   "minimo": -50.0,
+   "armado": true,
+   "hora": "12:47",
+   "entro": "12:47",
+   "minutos": 123,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-05",
+   "dia_semana": 4
+  },
+  {
+   "fecha": "2026-10-09",
    "senal": "BUY BUY & SELL SELL PUT",
    "lado": "PUT",
    "resultado": "G",
@@ -9613,6 +9813,26 @@
   },
   {
    "fecha": "2026-10-12",
+   "senal": "BB 1m Apertura",
+   "lado": "CALL",
+   "resultado": "P",
+   "detalle": "CALL 7835 a $5.00 · compra 09:31 · no llegó (máximo +0%) · precio operado",
+   "maximo": 0,
+   "unidad": "opción",
+   "minimo": -99.4,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": null,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-12",
+   "dia_semana": 0
+  },
+  {
+   "fecha": "2026-10-12",
    "senal": "GAP bajista (amigo)",
    "lado": "PUT",
    "resultado": "G",
@@ -9787,6 +10007,26 @@
    ],
    "semana": "2026-10-12",
    "dia_semana": 0
+  },
+  {
+   "fecha": "2026-10-13",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7790 a $4.45 · compra 10:54 · +35% en 32 min · precio operado",
+   "maximo": 43.8,
+   "unidad": "opción",
+   "minimo": -28.1,
+   "armado": true,
+   "hora": "10:54",
+   "entro": "10:54",
+   "minutos": 32,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-12",
+   "dia_semana": 1
   },
   {
    "fecha": "2026-10-13",
@@ -10087,6 +10327,26 @@
    ],
    "semana": "2026-10-12",
    "dia_semana": 1
+  },
+  {
+   "fecha": "2026-10-14",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7745 a $4.50 · compra 09:31 · +35% en 26 min · precio operado",
+   "maximo": 55.6,
+   "unidad": "opción",
+   "minimo": -61.1,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": 26,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-12",
+   "dia_semana": 2
   },
   {
    "fecha": "2026-10-14",
@@ -12923,6 +13183,26 @@
   },
   {
    "fecha": "2026-10-29",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7700 a $4.50 · compra 12:33 · +35% en 74 min",
+   "maximo": 86.7,
+   "unidad": "opción",
+   "minimo": -62.2,
+   "armado": true,
+   "hora": "12:33",
+   "entro": "12:33",
+   "minutos": 74,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-26",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-10-29",
    "senal": "BUY BUY & SELL SELL PUT",
    "lado": "PUT",
    "resultado": "G",
@@ -13175,6 +13455,26 @@
    ],
    "semana": "2026-10-26",
    "dia_semana": 3
+  },
+  {
+   "fecha": "2026-10-30",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7580 a $4.30 · compra 09:31 · +35% en 4 min",
+   "maximo": 46.5,
+   "unidad": "opción",
+   "minimo": 0,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": 4,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-10-26",
+   "dia_semana": 4
   },
   {
    "fecha": "2026-10-30",
@@ -15949,6 +16249,26 @@
   },
   {
    "fecha": "2026-11-19",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7135 a $4.30 · compra 10:38 · +35% en 84 min · precio operado",
+   "maximo": 87.2,
+   "unidad": "opción",
+   "minimo": -91.9,
+   "armado": true,
+   "hora": "10:38",
+   "entro": "10:38",
+   "minutos": 84,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-16",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-11-19",
    "senal": "BUY BUY & SELL SELL PUT",
    "lado": "PUT",
    "resultado": "G",
@@ -17805,6 +18125,26 @@
   },
   {
    "fecha": "2026-12-02",
+   "senal": "BB 1m Apertura",
+   "lado": "CALL",
+   "resultado": "G",
+   "detalle": "CALL 7425 a $4.00 · compra 10:49 · +35% en 21 min",
+   "maximo": 70.0,
+   "unidad": "opción",
+   "minimo": -31.2,
+   "armado": true,
+   "hora": "10:49",
+   "entro": "10:49",
+   "minutos": 21,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-02",
    "senal": "BUY BUY & SELL SELL CALL",
    "lado": "CALL",
    "resultado": "G",
@@ -18187,6 +18527,26 @@
   },
   {
    "fecha": "2026-12-03",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "P",
+   "detalle": "PUT 7280 a $5.10 · compra 09:31 · no llegó (máximo +4%)",
+   "maximo": 3.9,
+   "unidad": "opción",
+   "minimo": -99.0,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": null,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-03",
    "senal": "BUY BUY & SELL SELL CALL",
    "lado": "CALL",
    "resultado": "G",
@@ -18377,6 +18737,26 @@
    ],
    "semana": "2026-11-30",
    "dia_semana": 3
+  },
+  {
+   "fecha": "2026-12-04",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7275 a $4.90 · compra 09:31 · +35% en 17 min",
+   "maximo": 36.7,
+   "unidad": "opción",
+   "minimo": -51.0,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": 17,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-11-30",
+   "dia_semana": 4
   },
   {
    "fecha": "2026-12-04",
@@ -19026,6 +19406,26 @@
   },
   {
    "fecha": "2026-12-09",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7135 a $4.20 · compra 09:31 · +35% en 285 min",
+   "maximo": 35.7,
+   "unidad": "opción",
+   "minimo": -73.8,
+   "armado": true,
+   "hora": "09:31",
+   "entro": "09:31",
+   "minutos": 285,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-09",
    "senal": "Bollinger SPX Charlatan",
    "lado": "CALL",
    "resultado": "P",
@@ -19223,6 +19623,26 @@
    ],
    "semana": "2026-12-07",
    "dia_semana": 2
+  },
+  {
+   "fecha": "2026-12-10",
+   "senal": "BB 1m Apertura",
+   "lado": "PUT",
+   "resultado": "G",
+   "detalle": "PUT 7115 a $4.40 · compra 10:02 · +35% en 2 min · precio operado",
+   "maximo": 47.7,
+   "unidad": "opción",
+   "minimo": 0,
+   "armado": true,
+   "hora": "10:02",
+   "entro": "10:02",
+   "minutos": 2,
+   "activo": "SPX",
+   "activos": [
+    "SPX"
+   ],
+   "semana": "2026-12-07",
+   "dia_semana": 3
   },
   {
    "fecha": "2026-12-10",
