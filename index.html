@@ -274,8 +274,9 @@ label { color:var(--tenue); font-size:13px; }
 .circ .max b { color:#4ADE80; font-size:clamp(10px, 11.5cqw, 14px); } .circ .max b.neg { color:#F87171; }
 </style></head><body><div id="puerta" style="position:fixed;inset:0;background:#111;z-index:99999;display:flex;align-items:center;justify-content:center;font-family:sans-serif">
 <form onsubmit="return entrar(event)" style="text-align:center;color:#eee"><div style="margin-bottom:12px">Contraseña</div>
-<input id="clave_p" type="password" autofocus style="font-size:18px;padding:8px;border-radius:6px;border:0">
-<div id="mal_p" style="color:#f66;margin-top:8px;height:18px"></div></form></div>
+<input id="clave_p" type="password" autofocus autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" style="font-size:18px;padding:8px;border-radius:6px;border:0">
+<div><button type="submit" style="margin-top:12px;font-size:17px;padding:8px 26px;border-radius:6px;border:0;background:#3b82f6;color:#fff">Entrar</button></div>
+<div id="mal_p" style="color:#f66;margin-top:8px;min-height:18px"></div></form></div>
 <script>
 const fetch_orig=window.fetch.bind(window); let abrir_p; const datos_p=new Promise(r=>abrir_p=r);
 const b64_p=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
@@ -288,7 +289,9 @@ async function descifrar_p(clave){
 async function probar_p(clave){try{const t=await descifrar_p(clave);localStorage.setItem('clave_tablero',clave);abrir_p(clave);document.getElementById('puerta')?.remove();return true}catch(e){return false}}
 window.fetch=async(u,o)=>{if(String(u).startsWith('tablero_senales.json')){const clave=await datos_p;
  return new Response(await descifrar_p(clave),{headers:{'Content-Type':'application/json'}})}return fetch_orig(u,o)};
-async function entrar(e){if(e)e.preventDefault();if(!await probar_p(document.getElementById('clave_p').value.trim()))document.getElementById('mal_p').textContent='No es correcta';return false}
+async function entrar(e){if(e)e.preventDefault();const m=document.getElementById('mal_p');m.style.color='#aaa';m.textContent='Abriendo…';
+ const v=document.getElementById('clave_p').value.trim();
+ if(!await probar_p(v)&&!await probar_p(v.toLowerCase())){m.style.color='#f66';m.textContent='No es correcta'}return false}
 (async()=>{const g=localStorage.getItem('clave_tablero');if(g)await probar_p(g);})();
 </script>
 <header>
