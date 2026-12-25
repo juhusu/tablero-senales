@@ -606,6 +606,7 @@ function pintarResumen(xs) {
 const DESCRIPCION = {
   'Pulso Confirmado': 'Regla nuestra, mira cada 2 s el ánimo de todo el mercado. CALL cuando el día es alcista (empresas que suben − bajan > +150 y volumen a favor) y en el último minuto el VIX y el VIX1D bajan 0,05 o más y el ADD sube 15 o más, sin que los últimos 5 minutos vayan en contra (si van en contra, 5 min sin comprar ese lado). PUT al revés. Después de la señal espera a que una vela de 30 s del SPX cierre del lado bueno de su EMA 9 (arriba para CALL, abajo para PUT) y recién ahí compra la opción del SPX del día entre $4 y $6, la más cerca de $5; vende en +35%; sin stop. En papel desde el 18/12; el 16 y el 17/12 son los días con los que se armó.',
   'Cruce simple + volumen': 'SPY en 15 min con premarket: la banda de Bollinger llega a lo más angosto del día, la EMA 9 cruza la SMA 20 del lado del VWAP, la banda empieza a abrirse y esa vela tiene volumen igual o mayor que lo normal a esa hora. Compra la opción del SPX de unos $4,40 al cerrar la vela; vende en +35%; sin stop. En papel.',
+  'Bollinger 10 a.m.': 'Las dos primeras velas de 15 min del SPX (9:30 y 9:45) cierran fuera de la banda de Bollinger, las dos del mismo lado, y en las dos la banda se abre arriba y abajo. A las 10:00 compra la opción del SPX de unos $5 (entre $4 y $6): arriba CALL, abajo PUT; vende en +35% o a las 15:55; sin refuerzo ni stop. En papel desde el 2026-12-23; lo anterior está medido hacia atrás y sirvió para armar la regla.',
   'BB 1m Apertura': 'Con la banda de Bollinger de 1 hora del SPX muy angosta, la primera vela de 1 min que cierra fuera de su banda de 1 min. Compra la opción del SPX de unos $4,40 al minuto siguiente, para el lado de la ruptura; vende en +35%; sin stop. En papel.'
 };
 function mostrarLista(lista) {
@@ -800,11 +801,11 @@ function pintarHoy(D) {
   h += '<h3>📈 GAP de hoy</h3>';
   const gapsTodos = conHist.filter(x => base(x.senal) === 'GAP continuación');
   const gan = conHist.filter(x => x.senal === 'GAP continuación GANADOR');
-  if (H.gap) {
+  if (H.gap && typeof H.gap.mes_pct === 'number') {      /* 25/12: en un feriado falta el número de ayer (o el del MES) y la página entera no abría */
     const g = H.gap, lado = g.lado > 0 ? 'CALL' : g.lado < 0 ? 'PUT' : null;
     const mismo = g.lado !== 0 && Math.sign(g.lado) === Math.sign(g.ayer_pct || 0) && Math.abs(g.mes_pct) >= 0.05;
     h += `<div class="caja"><div class="grande">${g.lado > 0 ? '<span class="g">⬆ alcista</span>' : g.lado < 0 ? '<span class="p">⬇ bajista</span>' : '↔ sin GAP claro'}</div>`
-      + `<div>MES ${g.mes_pct > 0 ? '+' : ''}${g.mes_pct.toFixed(2)}% a las ${g.cuando} · ayer ${g.ayer_pct > 0 ? '+' : ''}${g.ayer_pct.toFixed(2)}%</div>`
+      + `<div>MES ${g.mes_pct > 0 ? '+' : ''}${g.mes_pct.toFixed(2)}% a las ${g.cuando}${typeof g.ayer_pct === 'number' ? ` · ayer ${g.ayer_pct > 0 ? '+' : ''}${g.ayer_pct.toFixed(2)}%` : ''}</div>`
       + (mismo ? `<div style="margin-top:4px">Sería <b>GAP continuación ${lado}</b>${g.ganador ? ' <b class="g">GANADOR</b>' : ' (no GANADOR: el GAP es más grande que ayer)'}</div>`
                : '<div style="margin-top:4px">No sería GAP continuación (va para el otro lado de ayer o muy chico).</div>')
       + `<div class="sub" style="margin-top:6px">GAP continuación: ${pctTxt(gapsTodos)} · los ${NOMBRE} ${pctTxt(gapsTodos.filter(x => x.dia_semana === ds))}<br>`
