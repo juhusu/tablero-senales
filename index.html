@@ -618,11 +618,15 @@ function mostrarLista(lista) {
   const conVenta = xs.some(x => x.venta);     /* 25/10: la hora en que se vendio, en las señales que la anotan */
   const conMax = xs.some(x => x.max_sin_tp !== null && x.max_sin_tp !== undefined);   /* 01/11: en todas las que lo tienen */
   const conRef = xs.some(x => x.refuerzo !== undefined);   /* 14/12: Bollinger SPX, si reforzó y con cuántos contratos */
+  /* 26/12/2026, pedido: "a esa señal le puedes poner cuánto costó cada contrato que se compró" (GAP Ruptura). El que compra la app: SPX, $400 a $600 */
+  const conCosto = xs.some(x => x.costo);
+  const costoTxt = (x) => x.sin_contrato ? '<span class="n" title="Ese día no hubo contrato de $400 a $600: el resultado es de otro contrato">no hubo</span>' : !x.costo ? '<span class="n">—</span>'
+    : `<span title="SPX ${x.lado} ${x.strike}${/aprox/.test(x.fuente || '') ? ' (aproximado: de ese día solo hay precios del XSP)' : ''}">${/aprox/.test(x.fuente || '') ? '≈ ' : ''}$${x.costo}</span>`;
   const refTxt = (x) => x.refuerzo === undefined ? '<span class="n">—</span>' : !x.refuerzo ? '<span class="n">no</span>'
     : `<span title="Primera compra: ${x.refuerzo.n0} contrato(s). Refuerzo: ${x.refuerzo.n1} más a $${x.refuerzo.precio.toFixed(2)}${x.refuerzo.promedio ? ' (promedio $' + x.refuerzo.promedio.toFixed(2) + ')' : ''}. Contratos con la cuenta de la regla: $50.000, 5% por día (70% entrada, 30% refuerzo).">`
       + `<b class="hora">${x.refuerzo.hora}</b> +${x.refuerzo.n1} <span class="n">(${x.refuerzo.n0}+${x.refuerzo.n1})</span></span>`;
   document.getElementById('det_tabla').innerHTML = '<tr><th>Día</th><th>Hora</th>' + (varias ? '<th style="text-align:left">Señal</th>' : '')
-    + '<th>Lado</th><th></th>' + (conVenta ? '<th>Entró</th><th>Vendió</th>' : '') + (conRef ? '<th title="Si reforzó: a qué hora, cuántos contratos sumó y en paréntesis primera compra + refuerzo">Refuerzo</th>' : '') + (conMax ? '<th title="Lo más alto que llegó la opción en el día después de comprar (hasta las 15:55), contra el precio de la primera compra, sin vender al TP">Máx. sin TP</th>' : '')
+    + '<th>Lado</th><th></th>' + (conCosto ? '<th title="Lo que costó 1 contrato de SPX: el que compra la app, de $400 a $600">Costó</th>' : '') + (conVenta ? '<th>Entró</th><th>Vendió</th>' : '') + (conRef ? '<th title="Si reforzó: a qué hora, cuántos contratos sumó y en paréntesis primera compra + refuerzo">Refuerzo</th>' : '') + (conMax ? '<th title="Lo más alto que llegó la opción en el día después de comprar (hasta las 15:55), contra el precio de la primera compra, sin vender al TP">Máx. sin TP</th>' : '')
     + '<th>' + (xs.length && xs.every(x => x.tp_fijo) ? 'TP alcanzado' : 'Máximo') + '</th><th>Tardó</th>'   /* 31/10: reglas con TP fijo */
     + '<th>En contra<span class="c-txt"> antes del máximo</span></th><th class="c-min">Mínimo (30 min)</th><th class="c-dat" style="text-align:left">Datos</th></tr>'
     + (xs.length ? '' : '<tr><td colspan="10" class="n" style="text-align:center;padding:18px">sin señales con estos filtros</td></tr>')
@@ -631,7 +635,7 @@ function mostrarLista(lista) {
       + `<td><b class="hora">${horaDe(x)}</b></td>` + (varias ? `<td style="text-align:left">${vista(x.senal)}</td>` : '')
       + `<td>${x.lado}</td>`     /* sin strike, entrada ni dolares (20/10, pedido con captura) */
       /* 25/10: el detalle de la señal al pasar el mouse por el resultado (por ejemplo, contra que precio se gano) */
-      + `<td title="${(x.detalle || '').replace(/"/g, '&quot;')}">${x.resultado === 'G' ? '✅' : x.resultado === 'P' ? '❌' : x.no_cuenta ? '—' : '…'}</td>`
+      + `<td title="${(x.detalle || '').replace(/"/g, '&quot;')}">${x.resultado === 'G' ? '✅' : x.resultado === 'P' ? '❌' : x.no_cuenta ? '—' : '…'}</td>` + (conCosto ? `<td>${costoTxt(x)}</td>` : '')
       + (conVenta ? `<td><b class="hora">${x.entro || '—'}</b></td><td title="${x.horas_calc ? (x.venta === 'no llegó' ? 'No tocó +10% en los 30 min de la medición' : String(x.venta || '').startsWith('~') ? 'Tocó +10% dentro de esa vela de 5 min (no hay velas de 1 min)' : 'Minuto en que tocó +10%') : ''}"><b class="hora">${x.venta === 'no llegó' ? '<span class="p">no llegó</span>' : x.venta || '—'}</b></td>` : '')
       + (conRef ? `<td>${refTxt(x)}</td>` : '')
       + (conMax ? `<td>${x.aprox && x.max_sin_tp != null ? '≈ ' : ''}${pc(x.max_sin_tp)}${x.hora_max_sin_tp ? ' <span class="n">' + x.hora_max_sin_tp + '</span>' : ''}</td>` : '')
