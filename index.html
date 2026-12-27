@@ -360,9 +360,11 @@ function base(s) { return s.replace(' GANADOR', ''); }
 /* 31/10, pedido con captura: "que se llame SELL & SELL (PUT) y el (PUT) en rojo un poquito neon ... BUY & BUY (CALL) y el
    (CALL) en verde un poquito neon". Solo lo que se VE: el nombre guardado sigue siendo "BUY BUY & SELL SELL CALL/PUT"
    (historial, app y pagina publica lo usan como clave). */
-const NOMBRES_VISTA = { 'BUY BUY & SELL SELL CALL': ['BUY & BUY', 'CALL'], 'BUY BUY & SELL SELL PUT': ['SELL & SELL', 'PUT'] };
-function vista(s) { const n = NOMBRES_VISTA[s]; return n ? `${n[0]} <span class="neon-${n[1] === 'CALL' ? 'c' : 'p'}">(${n[1]})</span>` : s; }
-function vistaTxt(s) { const n = NOMBRES_VISTA[s]; return n ? `${n[0]} (${n[1]})` : s; }
+const NOMBRES_VISTA = { 'BUY BUY & SELL SELL CALL': ['BUY & BUY', 'CALL'], 'BUY BUY & SELL SELL PUT': ['SELL & SELL', 'PUT'],
+  /* 27/12, pedido: "si es la misma, quítale el charlatán" (es la Bollinger SPX de la app). Tambien solo lo que se VE. */
+  'Bollinger SPX Charlatan': ['Bollinger SPX'] };
+function vista(s) { const n = NOMBRES_VISTA[s]; return n ? n.length < 2 ? n[0] : `${n[0]} <span class="neon-${n[1] === 'CALL' ? 'c' : 'p'}">(${n[1]})</span>` : s; }
+function vistaTxt(s) { const n = NOMBRES_VISTA[s]; return n ? n.length < 2 ? n[0] : `${n[0]} (${n[1]})` : s; }
 /* no_cuenta (27/10): filas que no van a tener resultado (la app no compró, vendida a mano): ni ganadas ni "por ver" */
 function cuenta(xs) { const g = xs.filter(x => x.resultado === 'G').length, p = xs.filter(x => x.resultado === 'P').length;
   return { g, p, n: xs.filter(x => !x.no_cuenta).length - g - p }; }
@@ -994,7 +996,7 @@ function pintar(D) {
   const hm = (x) => { const h = horaDe(x); return h ? h.padStart(5, '0') : '00:00'; };
   for (const s of [...todas].sort((a, b) => (b.fecha + hm(b)).localeCompare(a.fecha + hm(a)))) {
     const d = new Date(s.fecha + 'T12:00:00');
-    h += `<tr><td>${(DIAS[s.dia_semana] || '').slice(0, 3)} ${fechaCorta(s.fecha)} <b class="hora">${horaDe(s)}</b></td><td class="c-act">${(s.activos || [s.activo]).length > 1 ? s.activo + ' → SPX' : s.activo}</td><td style="text-align:left">${s.senal}${s.historico ? ' <span class="n" title="' + (s.fuente || '') + '">· historial</span>' : ''}</td><td>${s.lado}</td>`
+    h += `<tr><td>${(DIAS[s.dia_semana] || '').slice(0, 3)} ${fechaCorta(s.fecha)} <b class="hora">${horaDe(s)}</b></td><td class="c-act">${(s.activos || [s.activo]).length > 1 ? s.activo + ' → SPX' : s.activo}</td><td style="text-align:left">${s.senal.replace(' Charlatan', '')}${s.historico ? ' <span class="n" title="' + (s.fuente || '') + '">· historial</span>' : ''}</td><td>${s.lado}</td>`
       + `<td class="${s.resultado === 'G' ? 'g' : s.resultado === 'P' ? 'p' : 'n'}">${s.resultado === 'G' ? '✅<span class="c-txt"> ganada</span>' : s.resultado === 'P' ? '❌<span class="c-txt"> perdida</span>' : s.no_cuenta ? '—<span class="c-txt"> no cuenta</span>' : '…'}</td>`
       + `<td>${fmtMax(s)}</td><td class="c-det tenue" style="text-align:left">${sinHora(s)}</td></tr>`;
   }
