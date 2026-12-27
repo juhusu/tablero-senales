@@ -448,10 +448,10 @@ let MODAL = { grupo: 'Todas', semana: 'Todas', dia: 'Todos', fecha: null, vista:
    dejan pasar los filtros de arriba. Mas fuerte = mas % de aciertos; con el mismo %, la que tiene mas casos. Con menos
    de 5 señales se ve tenue (pocos casos). Clic: la lista de esas señales. */
 /* 31/10, pedido: "que se vea el tiempo del contrato en HH:mm:ss" y despues "el tiempo no me gusta, hazlo asi: H:mm".
-   Lo que tardo, de minutos a 0:05 (3 h 35 min = 3:35). */
+   Lo que tardo, de minutos a 0:05 (3 h 35 min = 3:35 H). 27/12, pedido: "cuando sean horas, ponle una H detrás, mayúscula" (1:34 parecía 1 min 34 s). */
 /* Y despues: "que solo aparezca la H cuando pase de una hora, sino mm min": 05 min, 35 min, 1:05, 3:35. */
 function hms(min) { const t = Math.max(0, Math.round(Number(min))), mm = String(t % 60).padStart(2, '0');
-  return t < 60 ? `${mm} min` : `${Math.floor(t / 60)}:${mm}`; }
+  return t < 60 ? `${mm} min` : `${Math.floor(t / 60)}:${mm}\u00A0H`; }
 function minutosDe(h) { const m = /^(\d{1,2}):(\d{2})$/.exec(h || ''); return m ? Number(m[1]) * 60 + Number(m[2]) : null; }
 /* La hora de la VELA como TradingView (su inicio). El UT Bot ya la anota asi; Heikin Ashi anota la hora de CIERRE de la
    vela de 10 min: se le restan 10 min para que las dos queden en la misma hora (23/10). */
@@ -655,7 +655,7 @@ function mostrarLista(lista) {
       + `<td>${x.tp_fijo && x.resultado === 'P' ? (x.costo && x.usd_10 < 0 ? `<span title="Perdió $${Math.round(-x.usd_10 / 10)} con 1 contrato, sin comisión">${pc(x.usd_10 / 10 / x.costo * 100)}</span>` : '<span class="p">no llegó</span>') : (x.aprox ? '<span title="aproximado: no hay precios de la opción de esa fecha">≈ </span>' : '') + pc(x.maximo)}${x.unidad && x.unidad !== 'opción' && x.maximo !== null ? ' <span class="n">' + x.unidad + '</span>' : ''}</td>`   /* 31/10 */
       /* 01/11: "min_aprox" = historial de velas de 5 min sin velas de 1 min: llego dentro de la primera vela, no se sabe
          en que minuto ni si antes bajo (antes decia "00 min" y "0,0%", que parecian exactos) */
-      + `<td class="tardo">${x.tardo_txt ? x.tardo_txt : x.min_aprox ? '<span title="Dentro de los primeros 5 minutos: para esta fecha u opción solo hay velas de 5 min">&lt; 5 min</span>' : x.maximo !== null && x.maximo !== undefined && x.maximo <= 0 && x.unidad === 'opción' ? '<span class="n" title="Nunca pasó del precio de compra: lo más alto fue al comprar">no subió</span>' : x.minutos !== undefined && x.minutos !== null ? hms(x.minutos) : '—'}</td>`
+      + `<td class="tardo">${x.tardo_txt ? x.tardo_txt.replace(/ h$/, '\u00A0H') : x.min_aprox ? '<span title="Dentro de los primeros 5 minutos: para esta fecha u opción solo hay velas de 5 min">&lt; 5 min</span>' : x.maximo !== null && x.maximo !== undefined && x.maximo <= 0 && x.unidad === 'opción' ? '<span class="n" title="Nunca pasó del precio de compra: lo más alto fue al comprar">no subió</span>' : x.minutos !== undefined && x.minutos !== null ? hms(x.minutos) : '—'}</td>`
       + `<td>${x.min_aprox ? '<span class="n" title="No se sabe: pasó dentro de la primera vela de 5 min">—</span>' : x.maximo !== null && x.maximo !== undefined && x.maximo <= 0 && x.unidad === 'opción' ? '<span class="n">—</span>' : pc(x.contra)}</td><td class="c-min">${pc(x.minimo)}</td>`
       + `<td style="text-align:left" class="tenue c-dat" title="${x.fuente || ''}">${fuenteCorta(x)}</td></tr>`).join('');
   columnasAjustables(document.getElementById('det_tabla'), 'lista');
