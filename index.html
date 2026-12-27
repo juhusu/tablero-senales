@@ -608,7 +608,7 @@ function pintarResumen(xs) {
     + `<div class="resumen"><span><b>${tot ? Math.round(100 * c.g / tot) + '%' : '—'}</b> aciertos (${c.g} de ${tot}${c.n ? ', ' + c.n + ' por ver' : ''})</span>`
     + (mMax === null ? '' : `<span>máximo típico <b class="g">${mMax > 0 ? '+' : ''}${mMax.toFixed(1)}%</b></span>`)
     + ((m) => !m ? '' : `<span class="sintp" title="${MAX_TITULO}">` + (m.sinTP ? `sin TP: típico ${maxTxt(m.tip)} · mínimo máximo ${maxTxt(m.min)}` : `mínimo máximo ${maxTxt(m.min)}`) + '</span>')(maximosDe(opc))
-    + (mCon === null ? '' : `<span>en contra antes del máximo, típico <b class="p">${mCon.toFixed(1)}%</b></span>`)
+    + (mCon === null ? '' : `<span>mal rato típico <b class="p">${mCon.toFixed(1)}%</b></span>`)
     + (mMin === null ? '' : `<span>llega al máximo en <b>${hms(mMin)}</b> (típico)</span>`) + '</div>'
 ;
   /* 12/12: la descripción va arriba a la derecha (pedido con captura: "en el rectángulo verde"), no debajo del título */
@@ -636,12 +636,14 @@ function mostrarLista(lista) {
   const costoTxt = (x) => x.sin_contrato ? '<span class="n" title="Ese día no hubo contrato de $400 a $600: el resultado es de otro contrato">no hubo</span>' : !x.costo ? '<span class="n">—</span>'
     : `<span title="SPX ${x.lado} ${x.strike}${/aprox/.test(x.fuente || '') ? ' (aproximado: de ese día solo hay precios del XSP)' : ''}">${/aprox/.test(x.fuente || '') ? '≈ ' : ''}$${x.costo}</span>`;
   const refTxt = (x) => x.refuerzo === undefined ? '<span class="n">—</span>' : !x.refuerzo ? '<span class="n">no</span>'
+    /* 27/12: Primer SALTO refuerza en dólares y otro día: se ve el día y la hora. Un refuerzo sin sus datos dice «sí» (antes la lista entera no cargaba) */
+    : typeof x.refuerzo.n1 !== 'number' ? (x.refuerzo.hora ? `<b class="hora" title="Refuerzo de $${x.refuerzo.usd} a $${Number(x.refuerzo.precio).toFixed(2)}">${x.refuerzo.hora}</b>` : 'sí')
     : `<span title="Primera compra: ${x.refuerzo.n0} contrato(s). Refuerzo: ${x.refuerzo.n1} más a $${x.refuerzo.precio.toFixed(2)}${x.refuerzo.promedio ? ' (promedio $' + x.refuerzo.promedio.toFixed(2) + ')' : ''}. Contratos con la cuenta de la regla: $50.000, 5% por día (70% entrada, 30% refuerzo).">`
       + `<b class="hora">${x.refuerzo.hora}</b> +${x.refuerzo.n1} <span class="n">(${x.refuerzo.n0}+${x.refuerzo.n1})</span></span>`;
   document.getElementById('det_tabla').innerHTML = '<tr><th>Día</th><th>Hora</th>' + (varias ? '<th style="text-align:left">Señal</th>' : '')
     + '<th>Lado</th><th></th>' + (conCosto ? '<th title="Lo que costó 1 contrato de SPX: el que compra la app, de $400 a $600">Costó</th>' : '') + (conVenta ? '<th>Entró</th><th>Vendió</th>' : '') + (conRef ? '<th title="Si reforzó: a qué hora, cuántos contratos sumó y en paréntesis primera compra + refuerzo">Refuerzo</th>' : '') + (conMax ? '<th title="Lo más alto que llegó la opción en el día después de comprar (hasta las 15:55), contra el precio de la primera compra, sin vender al TP">Máx. sin TP</th>' : '')
     + '<th>' + (xs.length && xs.every(x => x.tp_fijo) ? 'TP alcanzado' : 'Máximo') + '</th><th>Tardó</th>'   /* 31/10: reglas con TP fijo */
-    + '<th>En contra<span class="c-txt"> antes del máximo</span></th><th class="c-min">Mínimo (30 min)</th><th class="c-dat" style="text-align:left">Datos</th></tr>'
+    + '<th title="Lo más que bajó la opción antes de venderse o de llegar a su máximo">Mal rato</th><th class="c-min">Mínimo (30 min)</th><th class="c-dat" style="text-align:left">Datos</th></tr>'
     + (xs.length ? '' : '<tr><td colspan="10" class="n" style="text-align:center;padding:18px">sin señales con estos filtros</td></tr>')
     + xs.map(x => `<tr class="${x.resultado === 'G' ? 'fila-g' : x.resultado === 'P' ? 'fila-p' : ''}">`
       + `<td><span class="dsem">${(DIAS[x.dia_semana] || '').slice(0, 3)} </span>${fechaCorta(x.fecha)}${x.historico ? ' <span class="n h">· hist.</span>' : ''}${x.especial ? ' <span class="n" title="' + String(x.especial).replace(/"/g, '&quot;') + '">' + String(x.especial).split(':')[0] + '</span>' : ''}</td>`
