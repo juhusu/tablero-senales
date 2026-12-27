@@ -271,6 +271,7 @@ label { color:var(--tenue); font-size:13px; }
 #dias_f button { background:var(--panel); color:var(--tenue); border:1px solid var(--borde); border-radius:6px; padding:4px 9px; margin-right:3px; cursor:pointer; font:inherit; }
 #dias_f button.on { color:var(--texto); border-color:#F59E0B; background:#2A2112; }
 .circ .max { font-size:clamp(9px, 10.5cqw, 12.5px); color:#E5E7EB; margin-top:4px; line-height:1.3; }
+.resumen .sintp b { color:#4ADE80; } .resumen .sintp b.neg { color:#F87171; }
 .circ .max b { color:#4ADE80; font-size:clamp(10px, 11.5cqw, 14px); } .circ .max b.neg { color:#F87171; }
 </style></head><body><div id="puerta" style="position:fixed;inset:0;background:#111;z-index:99999;display:flex;align-items:center;justify-content:center;font-family:sans-serif">
 <form onsubmit="return entrar(event)" style="text-align:center;color:#eee"><div style="margin-bottom:12px">Contraseña</div>
@@ -332,7 +333,7 @@ async function entrar(e){if(e)e.preventDefault();const m=document.getElementById
 <div id="p_fuertes" hidden><div class="fz-tarjeta"><div class="fz-titulo">💪 Lo más fuerte · Heikin Ashi (velas de 10 min)</div>
 <div class="fuertes" id="fuertes"></div></div></div>
 
-<p class="leyenda" style="margin-top:18px"><b>Se dio</b> = después de la señal, la opción llegó a ganar 10% o más. <b>Máx. típico</b> = cuánto llegó a ganar la opción en un día normal de esa señal. Ojo: no se compara con entrar en cualquier otro momento, y en TSLA las opciones del día suben 10% muy seguido igual. La página se actualiza sola de lunes a viernes.</p>
+<p class="leyenda" style="margin-top:18px"><b>Se dio</b> = después de la señal, la opción llegó a ganar 10% o más. <b>Máx. típico</b> = cuánto llegó a ganar la opción en un día normal de esa señal; en las que venden a un TP fijo, se queda en ese TP. <b>Sin TP</b> = hasta dónde llegó la opción si no se vendía: el típico y el mínimo (la que menos subió), con ganadas y perdidas. Ojo: no se compara con entrar en cualquier otro momento, y en TSLA las opciones del día suben 10% muy seguido igual. La página se actualiza sola de lunes a viernes.</p>
 </main><aside id="hoy" class="hoy"></aside></div>
 <script>
 const COLORES = ['#60A5FA','#F59E0B','#A78BFA','#22D3EE','#F472B6','#34D399','#FB923C','#E879F9','#FACC15','#93C5FD'];
@@ -342,6 +343,16 @@ let activo = 'Todos';
 let diaSel = 'Todos';      // filtro por dia de la semana (20/10, pedido: "has un filtro por dias de la semana")
 function mediana(xs) { if (!xs.length) return null; const o = [...xs].sort((a, b) => a - b), m = Math.floor(o.length / 2);
   return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2; }
+/* 27/12, pedido: "que el tablero muestre el máximo típico en todas ... y el mínimo máximo también". El máx. típico de siempre se queda en el TP
+   (15% en las de TP fijo). Esto es SIN TP: hasta dónde llegó la opción aunque ya se hubiera vendido (la columna «Máx. sin TP»), con ganadas Y perdidas:
+   el típico y el de la que menos subió. La señal que no tiene esa columna usa la del máximo (sinTP = false). */
+function maximosDe(xs) {
+  const de = (k) => xs.filter(x => x.resultado === 'G' || x.resultado === 'P').map(x => x[k]).filter(v => v !== null && v !== undefined);
+  let v = de('max_sin_tp'); const sinTP = v.length > 0; if (!sinTP) v = de('maximo');
+  return v.length ? { sinTP, n: v.length, tip: mediana(v), min: Math.min(...v) } : null;
+}
+function maxTxt(v) { return `<b class="${v < 0 ? 'neg' : ''}">${v > 0 ? '+' : ''}${v.toFixed(1)}%</b>`; }
+const MAX_TITULO = 'Hasta dónde llegó la opción sin vender en el TP, contando ganadas y perdidas. Típico: la mitad llegó a más y la mitad a menos. Mínimo: la que menos subió.';
 function fmtMax(s) { if (s.maximo === null || s.maximo === undefined) return '<span class="n">—</span>';
   const u = s.unidad === 'opción' ? '' : s.unidad === 'SPY' ? ' SPY' : s.unidad === 'SPX' ? ' SPX' : ' GAP';
   return `<span class="${s.maximo >= 10 || (s.unidad !== 'opción' && s.maximo > 0) ? 'g' : s.maximo > 0 ? '' : 'p'}">${s.maximo > 0 ? '+' : ''}${s.maximo.toFixed(1)}%${u}</span>`; }
@@ -596,6 +607,7 @@ function pintarResumen(xs) {
   document.getElementById('det_titulo').innerHTML = (MODAL.grupo === 'Todas' ? 'Todas las señales' : vista(MODAL.grupo))
     + `<div class="resumen"><span><b>${tot ? Math.round(100 * c.g / tot) + '%' : '—'}</b> aciertos (${c.g} de ${tot}${c.n ? ', ' + c.n + ' por ver' : ''})</span>`
     + (mMax === null ? '' : `<span>máximo típico <b class="g">${mMax > 0 ? '+' : ''}${mMax.toFixed(1)}%</b></span>`)
+    + ((m) => !m ? '' : `<span class="sintp" title="${MAX_TITULO}">` + (m.sinTP ? `sin TP: típico ${maxTxt(m.tip)} · mínimo máximo ${maxTxt(m.min)}` : `mínimo máximo ${maxTxt(m.min)}`) + '</span>')(maximosDe(opc))
     + (mCon === null ? '' : `<span>en contra antes del máximo, típico <b class="p">${mCon.toFixed(1)}%</b></span>`)
     + (mMin === null ? '' : `<span>llega al máximo en <b>${hms(mMin)}</b> (típico)</span>`) + '</div>'
 ;
@@ -938,6 +950,7 @@ function pintar(D) {
     div.dataset.grupo = gr;
     div.innerHTML = `<h3>${vista(gr)}</h3><div class="caja"><canvas></canvas><div class="pct"><b class="${pct === null ? 'n' : pct >= 50 ? 'g' : 'p'}">${pct === null ? '—' : pct + '%'}</b>${pct === null ? '' : `<span class="cuantas">${c.g} de ${tot}</span>`}${c.n ? `<span class="porver">${c.n} por ver</span>` : ''}</div></div>`
       + `<div class="max">${mx === null ? '' : 'máx. típico <b class="' + (mx < 0 ? 'neg' : '') + '">' + (mx > 0 ? '+' : '') + mx.toFixed(1) + '%</b>' + (u === 'opción' ? '' : u === 'SPY' ? ' SPY' : u === 'SPX' ? ' SPX' : ' GAP')}</div>`
+      + ((m) => !m ? '' : `<div class="max sintp" title="${MAX_TITULO}">` + (m.sinTP ? `sin TP: típico ${maxTxt(m.tip)}<br>` : '') + `mínimo ${maxTxt(m.min)}` + '</div>')(maximosDe(fg.filter(f => f.unidad === u)))
       /* 25/10: si cuenta dias con que se armo la señal, que se vea (no son una prueba) */
       + (fg.some(f => f.armado) ? `<div class="max n" title="Esos días se usaron para armar la señal: no son una prueba. La prueba es desde que se mide en vivo.">${fg.every(f => f.armado) ? 'solo días del armado' : 'incluye días del armado'}</div>` : '');
     cc.appendChild(div);
