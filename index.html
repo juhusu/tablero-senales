@@ -392,6 +392,9 @@ let CELDAS = [];
 /* 31/10, pedido: "que la fecha se vea 19/OCT, 10/SEPT ... asi". */
 const MESES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEPT', 'OCT', 'NOV', 'DIC'];
 function fechaCorta(iso) { return iso ? `${iso.slice(8, 10)}/${MESES[Number(iso.slice(5, 7)) - 1] || iso.slice(5, 7)}` : ''; }
+/* 27/12, pedido: la que dura más de un día lleva la fecha de la salida (y del refuerzo): «22/12 11:30» se ve «22/DIC 11:30».
+   En Entró va solo la hora: "ya lo dice el día de la compra". */
+function conFecha(t) { const m = /^(\d\d)\/(\d\d) (\d\d?:\d\d(?::\d\d)?)$/.exec(t || ''); return m ? `${m[1]}/${MESES[Number(m[2]) - 1]}\u00A0${m[3]}` : t; }
 function rangoSemana(lunes) {
   const d = new Date(lunes + 'T12:00:00'), v = new Date(d.getTime() + 4 * 864e5);
   const dd = (x) => String(x.getDate()).padStart(2, '0'), mm = (x) => MESES[x.getMonth()];
@@ -630,6 +633,11 @@ function mostrarLista(lista) {
   const pc = (v) => v === null || v === undefined ? '<span class="n">—</span>'
     : `<span class="${v >= 0 ? 'g' : 'p'}">${v > 0 ? '+' : ''}${v.toFixed(1)}%</span>`;
   const varias = new Set(xs.map(x => x.grupo)).size > 1;
+  /* 27/12, pedido: "si le pones entró a tal hora, la columna hora sobra" y que en vez de Entró diga Compra: con la hora de compra (con segundos si están)
+     no va la columna Hora; la de la señal queda al pasar el ratón. Las que no anotan la compra siguen con Hora. */
+  const conCompra = xs.some(x => x.entro);
+  const compraTxt = (x) => { const h = horaDe(x), dif = h && x.entro && minutosDe(h) !== minutosDe(String(x.entro).split(':').slice(0, 2).join(':'));
+    return x.entro ? `<b class="hora"${dif ? ` title="La señal salió a las ${h}"` : ''}>${x.entro}</b>` : `<b class="hora" title="Hora de la señal">${h || '—'}</b>`; };
   const conVenta = xs.some(x => x.venta);     /* 25/10: la hora en que se vendio, en las señales que la anotan */
   const conMax = xs.some(x => x.max_sin_tp !== null && x.max_sin_tp !== undefined);   /* 01/11: en todas las que lo tienen */
   const conRef = xs.some(x => x.refuerzo !== undefined);   /* 14/12: Bollinger SPX, si reforzó y con cuántos contratos */
@@ -639,21 +647,21 @@ function mostrarLista(lista) {
     : `<span title="SPX ${x.lado} ${x.strike}${/aprox/.test(x.fuente || '') ? ' (aproximado: de ese día solo hay precios del XSP)' : ''}">${/aprox/.test(x.fuente || '') ? '≈ ' : ''}$${x.costo}</span>`;
   const refTxt = (x) => x.refuerzo === undefined ? '<span class="n">—</span>' : !x.refuerzo ? '<span class="n">no</span>'
     /* 27/12: Primer SALTO refuerza en dólares y otro día: se ve el día y la hora. Un refuerzo sin sus datos dice «sí» (antes la lista entera no cargaba) */
-    : typeof x.refuerzo.n1 !== 'number' ? (x.refuerzo.hora ? `<b class="hora" title="Refuerzo de $${x.refuerzo.usd} a $${Number(x.refuerzo.precio).toFixed(2)}">${x.refuerzo.hora}</b>` : 'sí')
+    : typeof x.refuerzo.n1 !== 'number' ? (x.refuerzo.hora ? `<b class="hora" title="Refuerzo de $${x.refuerzo.usd} a $${Number(x.refuerzo.precio).toFixed(2)}">${conFecha(x.refuerzo.hora)}</b>` : 'sí')
     : `<span title="Primera compra: ${x.refuerzo.n0} contrato(s). Refuerzo: ${x.refuerzo.n1} más a $${x.refuerzo.precio.toFixed(2)}${x.refuerzo.promedio ? ' (promedio $' + x.refuerzo.promedio.toFixed(2) + ')' : ''}. Contratos con la cuenta de la regla: $50.000, 5% por día (70% entrada, 30% refuerzo).">`
       + `<b class="hora">${x.refuerzo.hora}</b> +${x.refuerzo.n1} <span class="n">(${x.refuerzo.n0}+${x.refuerzo.n1})</span></span>`;
-  document.getElementById('det_tabla').innerHTML = '<tr><th>Día</th><th>Hora</th>' + (varias ? '<th style="text-align:left">Señal</th>' : '')
-    + '<th>Lado</th><th></th>' + (conCosto ? '<th title="Lo que costó 1 contrato de SPX: el que compra la app, de $400 a $600">Costó</th>' : '') + (conVenta ? '<th>Entró</th><th>Vendió</th>' : '') + (conRef ? '<th title="Si reforzó: a qué hora, cuántos contratos sumó y en paréntesis primera compra + refuerzo">Refuerzo</th>' : '') + (conMax ? '<th title="Lo más alto que llegó la opción en el día después de comprar (hasta las 15:55), contra el precio de la primera compra, sin vender al TP">Máx. sin TP</th>' : '')
+  document.getElementById('det_tabla').innerHTML = '<tr><th>Día</th>' + (conCompra ? '' : '<th>Hora</th>') + (varias ? '<th style="text-align:left">Señal</th>' : '')
+    + '<th>Lado</th><th></th>' + (conCosto ? '<th title="Lo que costó 1 contrato de SPX: el que compra la app, de $400 a $600">Costó</th>' : '') + (conCompra ? '<th>Compra</th>' : '') + (conVenta ? '<th>Vendió</th>' : '') + (conRef ? '<th title="Si reforzó: a qué hora, cuántos contratos sumó y en paréntesis primera compra + refuerzo">Refuerzo</th>' : '') + (conMax ? '<th title="Lo más alto que llegó la opción en el día después de comprar (hasta las 15:55), contra el precio de la primera compra, sin vender al TP">Máx. sin TP</th>' : '')
     + '<th>' + (xs.length && xs.every(x => x.tp_fijo) ? 'TP alcanzado' : 'Máximo') + '</th><th>Tardó</th>'   /* 31/10: reglas con TP fijo */
     + '<th title="Lo más que bajó la opción antes de venderse o de llegar a su máximo">Mal rato</th><th class="c-min">Mínimo (30 min)</th><th class="c-dat" style="text-align:left">Datos</th></tr>'
     + (xs.length ? '' : '<tr><td colspan="10" class="n" style="text-align:center;padding:18px">sin señales con estos filtros</td></tr>')
     + xs.map(x => `<tr class="${x.resultado === 'G' ? 'fila-g' : x.resultado === 'P' ? 'fila-p' : ''}">`
       + `<td><span class="dsem">${(DIAS[x.dia_semana] || '').slice(0, 3)} </span>${fechaCorta(x.fecha)}${x.historico ? ' <span class="n h">· hist.</span>' : ''}${x.especial ? ' <span class="n" title="' + String(x.especial).replace(/"/g, '&quot;') + '">' + String(x.especial).split(':')[0] + '</span>' : ''}</td>`
-      + `<td><b class="hora">${horaDe(x)}</b></td>` + (varias ? `<td style="text-align:left">${vista(x.senal)}</td>` : '')
+      + (conCompra ? '' : `<td><b class="hora">${horaDe(x)}</b></td>`) + (varias ? `<td style="text-align:left">${vista(x.senal)}</td>` : '')
       + `<td>${x.lado}</td>`     /* sin strike, entrada ni dolares (20/10, pedido con captura) */
       /* 25/10: el detalle de la señal al pasar el mouse por el resultado (por ejemplo, contra que precio se gano) */
       + `<td title="${(x.detalle || '').replace(/"/g, '&quot;')}">${x.resultado === 'G' ? '✅' : x.resultado === 'P' ? '❌' : x.no_cuenta ? '—' : '…'}</td>` + (conCosto ? `<td>${costoTxt(x)}</td>` : '')
-      + (conVenta ? `<td><b class="hora">${x.entro || '—'}</b></td><td title="${x.horas_calc ? (x.venta === 'no llegó' ? 'No tocó +10% en los 30 min de la medición' : String(x.venta || '').startsWith('~') ? 'Tocó +10% dentro de esa vela de 5 min (no hay velas de 1 min)' : 'Minuto en que tocó +10%') : ''}"><b class="hora">${x.venta === 'no llegó' ? '<span class="p">no llegó</span>' : x.venta || '—'}</b></td>` : '')
+      + (conCompra ? `<td>${compraTxt(x)}</td>` : '') + (conVenta ? `<td title="${x.horas_calc ? (x.venta === 'no llegó' ? 'No tocó +10% en los 30 min de la medición' : String(x.venta || '').startsWith('~') ? 'Tocó +10% dentro de esa vela de 5 min (no hay velas de 1 min)' : 'Minuto en que tocó +10%') : ''}"><b class="hora">${x.venta === 'no llegó' ? '<span class="p">no llegó</span>' : conFecha(x.venta) || '—'}</b></td>` : '')
       + (conRef ? `<td>${refTxt(x)}</td>` : '')
       + (conMax ? `<td>${x.aprox && x.max_sin_tp != null ? '≈ ' : ''}${pc(x.max_sin_tp)}${x.hora_max_sin_tp ? ' <span class="n">' + x.hora_max_sin_tp + '</span>' : ''}</td>` : '')
       + `<td>${x.tp_fijo && x.resultado === 'P' ? (x.costo && x.usd_10 < 0 ? `<span title="Perdió $${Math.round(-x.usd_10 / 10)} con 1 contrato, sin comisión">${pc(x.usd_10 / 10 / x.costo * 100)}</span>` : '<span class="p">no llegó</span>') : (x.aprox ? '<span title="aproximado: no hay precios de la opción de esa fecha">≈ </span>' : '') + pc(x.maximo)}${x.unidad && x.unidad !== 'opción' && x.maximo !== null ? ' <span class="n">' + x.unidad + '</span>' : ''}</td>`   /* 31/10 */
