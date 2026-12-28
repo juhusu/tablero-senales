@@ -637,7 +637,13 @@ function mostrarLista(lista) {
      no va la columna Hora; la de la señal queda al pasar el ratón. Las que no anotan la compra siguen con Hora. */
   const conCompra = xs.some(x => x.entro);
   const compraTxt = (x) => { const h = horaDe(x), dif = h && x.entro && minutosDe(h) !== minutosDe(String(x.entro).split(':').slice(0, 2).join(':'));
-    return x.entro ? `<b class="hora"${dif ? ` title="La señal salió a las ${h}"` : ''}>${x.entro}</b>` : `<b class="hora" title="Hora de la señal">${h || '—'}</b>`; };
+    if (!x.entro) return `<b class="hora" title="Hora de la señal">${h || '—'}</b>`;
+    /* 27/12, pedido por voz: "quiero ver en qué segundos se compró real": la de Schwab, si no la del papel, si no la de la medición (tools/segundos_tablero.py) */
+    const z = x.exacta || {}, real = z.de === 'schwab' || z.de === 'app', t = z.compra || x.entro;
+    const dice = [dif ? `La señal salió a las ${h}` : '', z.de === 'schwab' ? 'Segundo en que se compró en Schwab' : z.de === 'app' ? 'Compra real, con la hora de la app (falta la de Schwab)' : z.de === 'papel' ? 'Segundo en que la app compró en papel' : '',
+      z.de && z.de !== 'medida' && z.medida && z.medida !== t ? `El precio de la medición es de las ${z.medida}` : ''].filter(Boolean).join('. ');
+    return `<b class="hora"${dice ? ` title="${dice}"` : ''}>${t}</b>` + (real ? ' <span class="g de-schwab">Schwab</span>' : ''); };
+  const ventaTxt = (x) => x.exacta && x.exacta.venta ? String(x.venta).replace(/^\d{1,2}:\d{2}(?!:)/, x.exacta.venta) : x.venta;
   const conVenta = xs.some(x => x.venta);     /* 25/10: la hora en que se vendio, en las señales que la anotan */
   const conMax = xs.some(x => x.max_sin_tp !== null && x.max_sin_tp !== undefined);   /* 01/11: en todas las que lo tienen */
   const conRef = xs.some(x => x.refuerzo !== undefined);   /* 14/12: Bollinger SPX, si reforzó y con cuántos contratos */
@@ -661,7 +667,7 @@ function mostrarLista(lista) {
       + `<td>${x.lado}</td>`     /* sin strike, entrada ni dolares (20/10, pedido con captura) */
       /* 25/10: el detalle de la señal al pasar el mouse por el resultado (por ejemplo, contra que precio se gano) */
       + `<td title="${(x.detalle || '').replace(/"/g, '&quot;')}">${x.resultado === 'G' ? '✅' : x.resultado === 'P' ? '❌' : x.no_cuenta ? '—' : '…'}</td>` + (conCosto ? `<td>${costoTxt(x)}</td>` : '')
-      + (conCompra ? `<td>${compraTxt(x)}</td>` : '') + (conVenta ? `<td title="${x.horas_calc ? (x.venta === 'no llegó' ? 'No tocó +10% en los 30 min de la medición' : String(x.venta || '').startsWith('~') ? 'Tocó +10% dentro de esa vela de 5 min (no hay velas de 1 min)' : 'Minuto en que tocó +10%') : ''}"><b class="hora">${x.venta === 'no llegó' ? '<span class="p">no llegó</span>' : conFecha(x.venta) || '—'}</b></td>` : '')
+      + (conCompra ? `<td>${compraTxt(x)}</td>` : '') + (conVenta ? `<td title="${x.horas_calc ? (x.venta === 'no llegó' ? 'No tocó +10% en los 30 min de la medición' : String(x.venta || '').startsWith('~') ? 'Tocó +10% dentro de esa vela de 5 min (no hay velas de 1 min)' : 'Minuto en que tocó +10%') : ''}"><b class="hora">${x.venta === 'no llegó' ? '<span class="p">no llegó</span>' : conFecha(ventaTxt(x)) || '—'}</b></td>` : '')
       + (conRef ? `<td>${refTxt(x)}</td>` : '')
       + (conMax ? `<td>${x.aprox && x.max_sin_tp != null ? '≈ ' : ''}${pc(x.max_sin_tp)}${x.hora_max_sin_tp ? ' <span class="n">' + x.hora_max_sin_tp + '</span>' : ''}</td>` : '')
       + `<td>${x.tp_fijo && x.resultado === 'P' ? (x.costo && x.usd_10 < 0 ? `<span title="Perdió $${Math.round(-x.usd_10 / 10)} con 1 contrato, sin comisión">${pc(x.usd_10 / 10 / x.costo * 100)}</span>` : '<span class="p">no llegó</span>') : (x.aprox ? '<span title="aproximado: no hay precios de la opción de esa fecha">≈ </span>' : '') + pc(x.maximo)}${x.unidad && x.unidad !== 'opción' && x.maximo !== null ? ' <span class="n">' + x.unidad + '</span>' : ''}</td>`   /* 31/10 */
